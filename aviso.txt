@@ -1,17 +1,17 @@
-w3iAiUOhG2Vi7UDnNbAzADv1AAlFTEnpBNvJowfMP4RqHlMNNdlstFtKG4+ag0wDhXMLfZUHei9QYvB8VKmQp6fChXGOjoxCIgG0DrRO5E5fOkjXpb7UGITMy8y0Gn6kDI5iSkQ+0iNDGKg15iRqD2XgJCwv4fDRpOuv56ZKUsruXyXLEMy4OtXRZsxJLR9TVn0OlT6kJrQw9JbHX5c35HhEpZX53YvM944XvIDnwBVn5S+kUj0s01ZjIMRenQ6fZ4ccYzgQRD87JxPeGX8zPYjSG5p3CA3QxF7HmmlxxO5mY/pOj0PRDHy40fe2nqxmj9/dAIsIQfCK2T9vJvM0Pg==
+h5n9N069f3aqZzHHKPvhyxDFDJKDociP0yGd0gDSMChJ3P2/aLG9tMVkVL/LenkJa0IzUrwILxkLNCDG4YygA/pcNY02eBn///EXL3lPSvQCwoZPjTk7AhklNodKe0DCs0KwWHBx0GSI79xdPx3NhiGJ5LZk+6x+oNzY3e/67o/1TZJ6ZOkRbqDKg8Vm3YJnWaDQy9nMrQr8eMwzhvpFBR6ebwS/sZbdZFFcMNwWBYDGjLjZynlnAWVtzS3mi9+VVS8AqPWpiP/Sh6+UMSdpIOreqeTcX5b2RSMs7YDNCzZZTfJLbUU8qfhSB4Rj3OWPQ9O0a9XfYihYUZPU0ZG/JA==
 {
  "web": {
-  "v": 50,
+  "v": 51,
   "min": 16,
-  "file": "telas-50.zip",
-  "sha": "73005ba6c6313a89ea28d3f821b4eff6ba98556b40b8e1f813980e785b539cca",
-  "notes": "As 7 listas gratuitas entram na hora e aparecem em Ajustes"
+  "file": "telas-51.zip",
+  "sha": "b4ef9f96339fbb8a514dc5d5f6e29c08273822772daa19592fee95203f445782",
+  "notes": "Teste dos canais gratuitos, filtro de países, troca de fonte, guia em grade e gravação marcada pelo guia"
  },
  "apk": {
-  "code": 18,
-  "name": "4.3",
-  "file": "sintonia-18.apk",
-  "sha": "da3b64a54c2deb3885e45252a6551823f2c2d4a2bcf557f58f657c9aa161e2ed",
-  "notes": "Gravar canais e jogos, aba Gravados, aviso no início do jogo, widget e controle pelo relógio"
+  "code": 19,
+  "name": "4.4",
+  "file": "sintonia-19.apk",
+  "sha": "19566bcd1e0c8585c15a70d2197534b333b032ed52ba02845a5d355c929137d7",
+  "notes": "Pausar e voltar o ao vivo, aviso de gol com o aplicativo fechado, cortar e enviar gravações"
  }
 }
