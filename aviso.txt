@@ -1,11 +1,11 @@
-mD4coRg6mVPskNqVpuQ4E1buia2rNkMar+9h/8MLkgTKbo9PQ7SdpoHf4iAajeDaK+qoyfwUD36hPUeIFFwf4qSuBQTEsoxP3sJknKKBKkc+8NPw4nscz//IfNRDLzA65pfdom/AtmnlmHN+CKdMwqVre3nvrHbcnEk53doLeWuM1jGga4frlRyLlCcelX1Uc0cYyz6u4eZM8/wfQwTnv0YXW5TOCGfVd0sO+Y7JqcGt+5TK19awHpNEiiJgU/lrA1lXrFS0jAnvYrb3NbjGam13+/LWFQVMV/UgBKUuFBeqpxQAIv+eQtDcNwUuynmUZTfcSCttkvoUTwzZRXWZoQ==
+BIOJy0N4HBOqxNkOF3Nn4EZqnUmjRWlgiWoGdQxZRR6sJAG/q0Kjk2hcYBOXfTfL0Re1nfwaOBa0Qz4jJj78DfslljiG60K5MB8TwQ4u+oMS3elXQHUKXeN1tgO1rlo1Wk0rJQRhC9I7J47F2tj97CXAnnMw9kscAqD/FabJeUtpxIh4lGXXVtd/xdpwnnSHfiuL555FIbMTksYhy4CawwMdkyjLjlY0/tJ07QJlhfjdnfBQ98d/g+3jbdWKKEUf1Hq7AtkjEbUIdOwxJzs4odcDcv0vKeAGYv8YiIYr6AojVwXKzGzByNhY1QWX4M6yXsv2OfZ+qOPGgrw5/gRuCQ==
 {
  "web": {
-  "v": 52,
+  "v": 53,
   "min": 16,
-  "file": "telas-52.zip",
-  "sha": "552c3f18164ef627e61e807180e5c786e82100c14a50bf0c21fc968c2aaed7cb",
-  "notes": "Versão 5.0: aparelhos da casa, som e legenda do seu jeito, dois canais, por que trava, temas e bolão"
+  "file": "telas-53.zip",
+  "sha": "ac60480a6533854d22a85299f830d656abb7b12b586f3444c32e85ca9cdc7a48",
+  "notes": "Versão 5.0 completa, com o teste de internet corrigido"
  },
  "apk": {
   "code": 20,
