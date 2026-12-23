@@ -1,11 +1,11 @@
-BtvRsYbCC/Re1szrtUOc4zLvRDw+z2G5m8CcYwC4U5RbuCW1jvyGiemjiSR+WagCUYePt43gids5iHiljkZLBP7xIouaY8QDSJnsGG4Gh7Mt2kJjKn8roOQ8HC8SKkTJpVOw7acxCO9eHl64mwRse+5tJeqwPmcOoyRRwBgjS77cxrqGIfb5w96XYHhJNKKYLqKbfPgw5CRbeBAkDwIOkZfAxrRptivZiqfbUO8o6jf0fL5Bf7kliqdW9YjsFJNJKiA6ngU7lwKog5COE5VMKaxaGAQXFpMMqs/h2puovEZ7GPywX3Ek0ybtm/8apFUsNZ2lUhbGVPZO6DTtNyV/Cg==
+sfxfWsWzvMwbduJxw0GlLsNjf8S+JIAMhMmSXeTIDmaQyR9pzAfLO+Bznlj7h4ydvtgN3IoAbLV4ZGQvQwxw98L2p/LhWvWNgOr7n9eEgWRGQxX0HKtCP0aLxeY+ixubyG+Y+xa886Ovd570b9hiVKvNIekhRqhh8cUNrFinO/x15yCHcTnkHgh7WHAxeOyAQLm6+nCiPqWH9EP6wsVJfQD8klSyGdjGsk5BRp0dXuhMWsyDAh/+Tl9DN2j/IuKjCocqd/E8jSkyuODlwNxuNUH7TbjXa8YJKSzMVvY8konpzC71Whp7iU6PYAb+TjRp4iRba1vxueXlu+r4bE4QRw==
 {
  "web": {
-  "v": 42,
+  "v": 43,
   "min": 16,
-  "file": "telas-42.zip",
-  "sha": "3aaa74068fcdbad73fd90a917c32d1d66e6b07812d689fa7839c79e86abf538e",
-  "notes": "painel menor na tela inicial"
+  "file": "telas-43.zip",
+  "sha": "955154f9c59efec62e21f5c9bb540ec6278887555c5312204988929d7930a9da",
+  "notes": "atualização obrigatória ao entrar no aplicativo"
  },
  "apk": {
   "code": 16,
