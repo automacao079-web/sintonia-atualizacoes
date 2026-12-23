@@ -1,0 +1,17 @@
+BtvRsYbCC/Re1szrtUOc4zLvRDw+z2G5m8CcYwC4U5RbuCW1jvyGiemjiSR+WagCUYePt43gids5iHiljkZLBP7xIouaY8QDSJnsGG4Gh7Mt2kJjKn8roOQ8HC8SKkTJpVOw7acxCO9eHl64mwRse+5tJeqwPmcOoyRRwBgjS77cxrqGIfb5w96XYHhJNKKYLqKbfPgw5CRbeBAkDwIOkZfAxrRptivZiqfbUO8o6jf0fL5Bf7kliqdW9YjsFJNJKiA6ngU7lwKog5COE5VMKaxaGAQXFpMMqs/h2puovEZ7GPywX3Ek0ybtm/8apFUsNZ2lUhbGVPZO6DTtNyV/Cg==
+{
+ "web": {
+  "v": 42,
+  "min": 16,
+  "file": "telas-42.zip",
+  "sha": "3aaa74068fcdbad73fd90a917c32d1d66e6b07812d689fa7839c79e86abf538e",
+  "notes": "painel menor na tela inicial"
+ },
+ "apk": {
+  "code": 16,
+  "name": "4.1",
+  "file": "sintonia-16.apk",
+  "sha": "7aae6504af7517c23cb2147e15f1c63f8bf093aa9bc5a47115dad6739db0fb00",
+  "notes": "Atualização pela internet"
+ }
+}
