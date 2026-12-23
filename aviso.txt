@@ -1,11 +1,11 @@
-sfxfWsWzvMwbduJxw0GlLsNjf8S+JIAMhMmSXeTIDmaQyR9pzAfLO+Bznlj7h4ydvtgN3IoAbLV4ZGQvQwxw98L2p/LhWvWNgOr7n9eEgWRGQxX0HKtCP0aLxeY+ixubyG+Y+xa886Ovd570b9hiVKvNIekhRqhh8cUNrFinO/x15yCHcTnkHgh7WHAxeOyAQLm6+nCiPqWH9EP6wsVJfQD8klSyGdjGsk5BRp0dXuhMWsyDAh/+Tl9DN2j/IuKjCocqd/E8jSkyuODlwNxuNUH7TbjXa8YJKSzMVvY8konpzC71Whp7iU6PYAb+TjRp4iRba1vxueXlu+r4bE4QRw==
+VoOqT8zZdLsyj0ec+UOAkYEWZsi/2fivDfzzaExqyPrcjzNbrVCX+GSXDHN9v1Moayc712h4lh35HteredaYpYw1/ERkcEH6bBlHGKXxi4niJ4BM7GXROSkasmJWsCwe0S9nUwWptbLkCLMwBibEkoeOID9zWufbQnFP37lx9Xzq8xXnzP2dOf5R9MCJSwiihJitu+3vySTsIWt96g2cwJLk0EaIwncrzuMLfRHxK7tbyF+iExQ3c/pMzhqhbQrsWAJJNeTu61oKQHeX1eL/TDxqaM4kfcnc0rEJ7jUdGisWjtNaJSVdwRZgyGuvkU0TeVJhcgQp2wqJmoySz2b9Hw==
 {
  "web": {
-  "v": 43,
+  "v": 44,
   "min": 16,
-  "file": "telas-43.zip",
-  "sha": "955154f9c59efec62e21f5c9bb540ec6278887555c5312204988929d7930a9da",
-  "notes": "atualização obrigatória ao entrar no aplicativo"
+  "file": "telas-44.zip",
+  "sha": "721f576bc6bc8879925857f6fdc0cc9f4678a5820487ef5998c05e18cde7cc5a",
+  "notes": "pedir e autorizar acesso à lista, pessoas conectadas e grupo pela internet"
  },
  "apk": {
   "code": 16,
