@@ -1,17 +1,17 @@
-IVYT7Y+8hdtJ5Sr2vwr2OfMxzOk8O1YAhmqjdQvsikPXU4x3EP/hV6MZo2JCPKuy1fzWPtQUWTAhZ+I87iIFmvlMt+tG7vgm2JjIotSFaGv30omEbmU0f1QUELSKO2M2BoYmCELtKMwvbULSZbWvUWuaekFYUeDx3mEXN8+hL4KAT4trYY07S0asLzy/Inb/M/jYFcN9BIVVc/GPQwytG11HEywLsXI2vGjEGyY3Cf4E+aZM898xF+p+nZclZj2FJeo2t0g1Wuh0QA4PyZ40tuFNIelNVtV2+oaOghNrW5RTD0s3bVe+jnKjOkK4wiaBCq1qNWEfunT+V+DSjyJNVw==
+axMKFM5rPmW2rnMIiqUlS8Vj7re94O22jmBPdQiA+IA78D6RqaAfbUv+yqUxFRf63GA1AS8wNjXYKGvvFvGoQxr1Heo6MogJvxT+tz23SU69KK42toFsYc0aMiWE6rORjjbqUM+R57IXShI2XD5om4ADI22Ibig/awGrV60pObdaoSwIIHupao/0i87+tznOxs0vGCNJJ9BFvWDWm/pzpxf0yhnw/ruloIJnXtKfL2mm8eCIyFMMX6AucnhzTrbsebp171IKofPY68f3DSuOabe+0/K5X8RC6nfCRCgxlJSMz9LCw2nmcqyUaTlcakzb7Fev1xJ4yJQ4xqHnoQs5cA==
 {
  "web": {
-  "v": 45,
+  "v": 46,
   "min": 16,
-  "file": "telas-45.zip",
-  "sha": "11af80bbf612caaf0f32776ee61d00b08cc6ba9ed326bf801cdd84856da9ea49",
-  "notes": "salas com autorização, chat e reações, votação, sessão marcada, limite de telas e acesso com prazo"
+  "file": "telas-46.zip",
+  "sha": "b38db022983e7a975aa3fc9a70e9c2f566543440161cca170d695f49353787e0",
+  "notes": "aba Times com agenda e canal do jogo, perfis e perfil infantil, busca por voz, detalhes do filme, lembretes e correção dos cartões do player"
  },
  "apk": {
-  "code": 16,
-  "name": "4.1",
-  "file": "sintonia-16.apk",
-  "sha": "7aae6504af7517c23cb2147e15f1c63f8bf093aa9bc5a47115dad6739db0fb00",
-  "notes": "Atualização pela internet"
+  "code": 17,
+  "name": "4.2",
+  "file": "sintonia-17.apk",
+  "sha": "b70bb99063692ea47f4977c9f34d39fff652db77b6e1a6e75e87845afe9570d2",
+  "notes": "Busca por voz, lembretes e aviso de pedido com o app fechado"
  }
 }
