@@ -1,11 +1,11 @@
-VoOqT8zZdLsyj0ec+UOAkYEWZsi/2fivDfzzaExqyPrcjzNbrVCX+GSXDHN9v1Moayc712h4lh35HteredaYpYw1/ERkcEH6bBlHGKXxi4niJ4BM7GXROSkasmJWsCwe0S9nUwWptbLkCLMwBibEkoeOID9zWufbQnFP37lx9Xzq8xXnzP2dOf5R9MCJSwiihJitu+3vySTsIWt96g2cwJLk0EaIwncrzuMLfRHxK7tbyF+iExQ3c/pMzhqhbQrsWAJJNeTu61oKQHeX1eL/TDxqaM4kfcnc0rEJ7jUdGisWjtNaJSVdwRZgyGuvkU0TeVJhcgQp2wqJmoySz2b9Hw==
+IVYT7Y+8hdtJ5Sr2vwr2OfMxzOk8O1YAhmqjdQvsikPXU4x3EP/hV6MZo2JCPKuy1fzWPtQUWTAhZ+I87iIFmvlMt+tG7vgm2JjIotSFaGv30omEbmU0f1QUELSKO2M2BoYmCELtKMwvbULSZbWvUWuaekFYUeDx3mEXN8+hL4KAT4trYY07S0asLzy/Inb/M/jYFcN9BIVVc/GPQwytG11HEywLsXI2vGjEGyY3Cf4E+aZM898xF+p+nZclZj2FJeo2t0g1Wuh0QA4PyZ40tuFNIelNVtV2+oaOghNrW5RTD0s3bVe+jnKjOkK4wiaBCq1qNWEfunT+V+DSjyJNVw==
 {
  "web": {
-  "v": 44,
+  "v": 45,
   "min": 16,
-  "file": "telas-44.zip",
-  "sha": "721f576bc6bc8879925857f6fdc0cc9f4678a5820487ef5998c05e18cde7cc5a",
-  "notes": "pedir e autorizar acesso à lista, pessoas conectadas e grupo pela internet"
+  "file": "telas-45.zip",
+  "sha": "11af80bbf612caaf0f32776ee61d00b08cc6ba9ed326bf801cdd84856da9ea49",
+  "notes": "salas com autorização, chat e reações, votação, sessão marcada, limite de telas e acesso com prazo"
  },
  "apk": {
   "code": 16,
