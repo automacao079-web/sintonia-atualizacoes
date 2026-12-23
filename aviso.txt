@@ -1,17 +1,17 @@
-QJQ+JUyfBtNJDiGjh10PVvkZn0+S/YG9nUJ7haPtfBYsE/gXEAeR9euvX0QbMYl6TKTAFPXqRDagtgiXbIFTuXFEGpl/QKAcz/GHqMPo8qliDads18OLi0Z3l2JKLYcxfSIOs8DM9ZE6BkkCpyZj0BU+96hEhZEfOqIIpML3x3nL5kH38nhO8PS+CaTPtB+s0gTiSbjm5PNBfN2NeX+I2Zice5T1bQdX48rNQmLWvt+JIHt7mnHzY4voq2m4rezytQ8gk8BZ5M5hpn/PUSBAoCb5PTTv3RR1wvGEQS9KiHKWRUl+/ED7VljTy124+rKvlq9aBwlSb34uaGqe2BrSBw==
+La+4pNaayEWBekFQRsW+EyYSwL9wrLe9bvmjXy22rpG7EVZ2e9y7viGYC05miqZC/6TlkD2n69V+p5I+qK/p2GW5rlI1BH5WOTvwTPZ2BSvD1p3KYP2iWOx26OGjfNzKcRzMBTRIcZTWl+fXBi3zH1UFrL7GzSVY8cWK+2AaF+zdOBPPC2laT8Pqoj7e876xAl8cvh3AJxJ3i/Rp7Zu9pjik7kkrWxKDpgIX7YW/b9kULlDFp+hB9VRw1sOl2qxQzk7leuWpqmnEv/Hl4n3OILgTeHfnkHZX7u3Oixq36Dcp8YvbMpEAxzRHcbnWJpB6hoPHlE9darQM/lboERBduA==
 {
  "web": {
-  "v": 47,
+  "v": 48,
   "min": 16,
-  "file": "telas-47.zip",
-  "sha": "5165f6386945a75061522eb567abd7c938dc99cb203274dc96c1ed773c13daac",
-  "notes": "correção da troca de páginas"
+  "file": "telas-48.zip",
+  "sha": "be267fd887626b94e7671f91d3d223663a97876f4a5166454fe9692780445281",
+  "notes": "Placar ao vivo, tabela, canal reserva, sugestões e resumo do mês"
  },
  "apk": {
-  "code": 17,
-  "name": "4.2",
-  "file": "sintonia-17.apk",
-  "sha": "b70bb99063692ea47f4977c9f34d39fff652db77b6e1a6e75e87845afe9570d2",
-  "notes": "Busca por voz, lembretes e aviso de pedido com o app fechado"
+  "code": 18,
+  "name": "4.3",
+  "file": "sintonia-18.apk",
+  "sha": "da3b64a54c2deb3885e45252a6551823f2c2d4a2bcf557f58f657c9aa161e2ed",
+  "notes": "Gravar canais e jogos, aba Gravados, aviso no início do jogo, widget e controle pelo relógio"
  }
 }
