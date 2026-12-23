@@ -1,17 +1,17 @@
-BykiR+kTHedcYYd7NKXpBteXlQ0Ub3qTmL2zbgnzqjXkL3Fr3Dkar3lHmUYtsQSInbeobWNWzS0b/bzrre5qV1aFMwqIjhbg5yHYkFYpSnEOu2eJwKQAivoBCiXL30sUc0CHzbeXJw/4OZTwVLNxklBWaTNLmW1szHZqwYzZgpaZFiVmCu1IlWO9uiBJwQsg+B6+OYDTK+E72QxNIoW6APBNKdmbcZhDomjm2P6bnMht7hHjTVmTe/ErLIac7ZNN56wk6du9dPjIVQQrO3q9/W82X2D0SAUsqdCd023CG6gF4udTbIRN6v/2tNGBOOWDPjKqUMtPByanPAtJjk8p+w==
+HUZsK+gmVrU5l3ZqxGIAAr+X2+DVycTlQ+x3d2Mgn3jPm6hdVGtdGTpu/3lBy9g/2SJUdPEpncgGQoVkP+aCxLeaW4qJA8yfRxxTEFwo0ydOCoqOpc7FCK7TnKe/sUIlvgNjwWDQg4w8H2J0h9DmuNWgX5k/FCe5gOajmDsIyWYJ1pHlDlooarQlcpcluDnFVFnZDkOJwMSQLJyCzIGFQEWRttefUUudEDN7tggCaNxjzfYrSWG/0Jm5a3VCcFXzs2B6zi6SVp69cZXE4EObMR4oxFPJcJC82YlyOfV6xl9ELVvo6jNzplNdQI+CTwkHsZSfeg5J8vkJrLPpEC9Nqg==
 {
  "web": {
-  "v": 54,
+  "v": 55,
   "min": 16,
-  "file": "telas-54.zip",
-  "sha": "a1d022da05e35c9f080345ac895df91f432197827b990c08d6963bb1a08c1ef9",
-  "notes": "Quem tem acesso à sua lista vê canais, filmes e séries de todas as listas juntos"
+  "file": "telas-55.zip",
+  "sha": "fb35f0e7076f3b7182bef44d5c3ad483472af71663fbf0d9f0918e685ecadb52",
+  "notes": "Pedidos de filmes, avisos de problema, o que cada pessoa pode ver, novidades da semana, coleções, filtros, títulos por ator e sua nota"
  },
  "apk": {
-  "code": 20,
-  "name": "5.0",
-  "file": "sintonia-20.apk",
-  "sha": "7e2b625a1c0da733257a304918d32cce0c97870eb8dbb58b8cf2773e6df63188",
-  "notes": "Versão 5.0: aparelhos da casa, som e legenda do seu jeito, dois canais, por que trava, temas e bolão. Também para TV e projetor"
+  "code": 21,
+  "name": "5.1",
+  "file": "sintonia-21.apk",
+  "sha": "87dbf01a04588b040c81e1ece0a161edaa76a2b3e60a30a78fd674aac190b592",
+  "notes": "Pedidos de filmes, avisos de problema, o que cada pessoa pode ver, novidades da semana, coleções, filtros, títulos por ator e sua nota. Na TV: continuar na tela inicial, protetor de tela e som surround"
  }
 }
