@@ -1,11 +1,11 @@
-La+4pNaayEWBekFQRsW+EyYSwL9wrLe9bvmjXy22rpG7EVZ2e9y7viGYC05miqZC/6TlkD2n69V+p5I+qK/p2GW5rlI1BH5WOTvwTPZ2BSvD1p3KYP2iWOx26OGjfNzKcRzMBTRIcZTWl+fXBi3zH1UFrL7GzSVY8cWK+2AaF+zdOBPPC2laT8Pqoj7e876xAl8cvh3AJxJ3i/Rp7Zu9pjik7kkrWxKDpgIX7YW/b9kULlDFp+hB9VRw1sOl2qxQzk7leuWpqmnEv/Hl4n3OILgTeHfnkHZX7u3Oixq36Dcp8YvbMpEAxzRHcbnWJpB6hoPHlE9darQM/lboERBduA==
+J+aRUMnEl1wutVaC9zVx4OdiiVu53GHBONXM+CS7WeAgQ+pxJofbn9l5bGQyoryoz4uj0oU22lZbinMgYAxISrQouxxVBGnWnQNaVmeaPCfuMMgNYr+wR/sumVcxt1AzJEWWpCk/8C0hQZ2khbN1URq6ybg9ugjol9lPqlRcwZIhCAVTFDd/CYZkV+3Hu2PYfHdboFGimbzSDZWSI+oMAVzkd0Q+/pz9vklOgC+jAW4uqa2Mb7cSegwkoHH6mc8KxUrkJDagArjQibRVQAHwiRtNwJRpdhyg66+0Ne+jvNYuFZzHeS3oR4EqB6dWj9XwVE7zwdEboc9w0pITUWmNAA==
 {
  "web": {
-  "v": 48,
+  "v": 49,
   "min": 16,
-  "file": "telas-48.zip",
-  "sha": "be267fd887626b94e7671f91d3d223663a97876f4a5166454fe9692780445281",
-  "notes": "Placar ao vivo, tabela, canal reserva, sugestões e resumo do mês"
+  "file": "telas-49.zip",
+  "sha": "b0a15422718363ba34b83336e8279af6d7dc22ef7deb392517184a40ad8c4fe7",
+  "notes": "Várias listas ao mesmo tempo: canais, filmes e séries de todas elas juntos"
  },
  "apk": {
   "code": 18,
