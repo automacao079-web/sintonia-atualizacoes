@@ -1,11 +1,11 @@
-J+aRUMnEl1wutVaC9zVx4OdiiVu53GHBONXM+CS7WeAgQ+pxJofbn9l5bGQyoryoz4uj0oU22lZbinMgYAxISrQouxxVBGnWnQNaVmeaPCfuMMgNYr+wR/sumVcxt1AzJEWWpCk/8C0hQZ2khbN1URq6ybg9ugjol9lPqlRcwZIhCAVTFDd/CYZkV+3Hu2PYfHdboFGimbzSDZWSI+oMAVzkd0Q+/pz9vklOgC+jAW4uqa2Mb7cSegwkoHH6mc8KxUrkJDagArjQibRVQAHwiRtNwJRpdhyg66+0Ne+jvNYuFZzHeS3oR4EqB6dWj9XwVE7zwdEboc9w0pITUWmNAA==
+w3iAiUOhG2Vi7UDnNbAzADv1AAlFTEnpBNvJowfMP4RqHlMNNdlstFtKG4+ag0wDhXMLfZUHei9QYvB8VKmQp6fChXGOjoxCIgG0DrRO5E5fOkjXpb7UGITMy8y0Gn6kDI5iSkQ+0iNDGKg15iRqD2XgJCwv4fDRpOuv56ZKUsruXyXLEMy4OtXRZsxJLR9TVn0OlT6kJrQw9JbHX5c35HhEpZX53YvM944XvIDnwBVn5S+kUj0s01ZjIMRenQ6fZ4ccYzgQRD87JxPeGX8zPYjSG5p3CA3QxF7HmmlxxO5mY/pOj0PRDHy40fe2nqxmj9/dAIsIQfCK2T9vJvM0Pg==
 {
  "web": {
-  "v": 49,
+  "v": 50,
   "min": 16,
-  "file": "telas-49.zip",
-  "sha": "b0a15422718363ba34b83336e8279af6d7dc22ef7deb392517184a40ad8c4fe7",
-  "notes": "Várias listas ao mesmo tempo: canais, filmes e séries de todas elas juntos"
+  "file": "telas-50.zip",
+  "sha": "73005ba6c6313a89ea28d3f821b4eff6ba98556b40b8e1f813980e785b539cca",
+  "notes": "As 7 listas gratuitas entram na hora e aparecem em Ajustes"
  },
  "apk": {
   "code": 18,
