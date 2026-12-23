@@ -1,11 +1,11 @@
-axMKFM5rPmW2rnMIiqUlS8Vj7re94O22jmBPdQiA+IA78D6RqaAfbUv+yqUxFRf63GA1AS8wNjXYKGvvFvGoQxr1Heo6MogJvxT+tz23SU69KK42toFsYc0aMiWE6rORjjbqUM+R57IXShI2XD5om4ADI22Ibig/awGrV60pObdaoSwIIHupao/0i87+tznOxs0vGCNJJ9BFvWDWm/pzpxf0yhnw/ruloIJnXtKfL2mm8eCIyFMMX6AucnhzTrbsebp171IKofPY68f3DSuOabe+0/K5X8RC6nfCRCgxlJSMz9LCw2nmcqyUaTlcakzb7Fev1xJ4yJQ4xqHnoQs5cA==
+QJQ+JUyfBtNJDiGjh10PVvkZn0+S/YG9nUJ7haPtfBYsE/gXEAeR9euvX0QbMYl6TKTAFPXqRDagtgiXbIFTuXFEGpl/QKAcz/GHqMPo8qliDads18OLi0Z3l2JKLYcxfSIOs8DM9ZE6BkkCpyZj0BU+96hEhZEfOqIIpML3x3nL5kH38nhO8PS+CaTPtB+s0gTiSbjm5PNBfN2NeX+I2Zice5T1bQdX48rNQmLWvt+JIHt7mnHzY4voq2m4rezytQ8gk8BZ5M5hpn/PUSBAoCb5PTTv3RR1wvGEQS9KiHKWRUl+/ED7VljTy124+rKvlq9aBwlSb34uaGqe2BrSBw==
 {
  "web": {
-  "v": 46,
+  "v": 47,
   "min": 16,
-  "file": "telas-46.zip",
-  "sha": "b38db022983e7a975aa3fc9a70e9c2f566543440161cca170d695f49353787e0",
-  "notes": "aba Times com agenda e canal do jogo, perfis e perfil infantil, busca por voz, detalhes do filme, lembretes e correção dos cartões do player"
+  "file": "telas-47.zip",
+  "sha": "5165f6386945a75061522eb567abd7c938dc99cb203274dc96c1ed773c13daac",
+  "notes": "correção da troca de páginas"
  },
  "apk": {
   "code": 17,
