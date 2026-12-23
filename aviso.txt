@@ -1,17 +1,17 @@
-h5n9N069f3aqZzHHKPvhyxDFDJKDociP0yGd0gDSMChJ3P2/aLG9tMVkVL/LenkJa0IzUrwILxkLNCDG4YygA/pcNY02eBn///EXL3lPSvQCwoZPjTk7AhklNodKe0DCs0KwWHBx0GSI79xdPx3NhiGJ5LZk+6x+oNzY3e/67o/1TZJ6ZOkRbqDKg8Vm3YJnWaDQy9nMrQr8eMwzhvpFBR6ebwS/sZbdZFFcMNwWBYDGjLjZynlnAWVtzS3mi9+VVS8AqPWpiP/Sh6+UMSdpIOreqeTcX5b2RSMs7YDNCzZZTfJLbUU8qfhSB4Rj3OWPQ9O0a9XfYihYUZPU0ZG/JA==
+mD4coRg6mVPskNqVpuQ4E1buia2rNkMar+9h/8MLkgTKbo9PQ7SdpoHf4iAajeDaK+qoyfwUD36hPUeIFFwf4qSuBQTEsoxP3sJknKKBKkc+8NPw4nscz//IfNRDLzA65pfdom/AtmnlmHN+CKdMwqVre3nvrHbcnEk53doLeWuM1jGga4frlRyLlCcelX1Uc0cYyz6u4eZM8/wfQwTnv0YXW5TOCGfVd0sO+Y7JqcGt+5TK19awHpNEiiJgU/lrA1lXrFS0jAnvYrb3NbjGam13+/LWFQVMV/UgBKUuFBeqpxQAIv+eQtDcNwUuynmUZTfcSCttkvoUTwzZRXWZoQ==
 {
  "web": {
-  "v": 51,
+  "v": 52,
   "min": 16,
-  "file": "telas-51.zip",
-  "sha": "b4ef9f96339fbb8a514dc5d5f6e29c08273822772daa19592fee95203f445782",
-  "notes": "Teste dos canais gratuitos, filtro de países, troca de fonte, guia em grade e gravação marcada pelo guia"
+  "file": "telas-52.zip",
+  "sha": "552c3f18164ef627e61e807180e5c786e82100c14a50bf0c21fc968c2aaed7cb",
+  "notes": "Versão 5.0: aparelhos da casa, som e legenda do seu jeito, dois canais, por que trava, temas e bolão"
  },
  "apk": {
-  "code": 19,
-  "name": "4.4",
-  "file": "sintonia-19.apk",
-  "sha": "19566bcd1e0c8585c15a70d2197534b333b032ed52ba02845a5d355c929137d7",
-  "notes": "Pausar e voltar o ao vivo, aviso de gol com o aplicativo fechado, cortar e enviar gravações"
+  "code": 20,
+  "name": "5.0",
+  "file": "sintonia-20.apk",
+  "sha": "7e2b625a1c0da733257a304918d32cce0c97870eb8dbb58b8cf2773e6df63188",
+  "notes": "Versão 5.0: aparelhos da casa, som e legenda do seu jeito, dois canais, por que trava, temas e bolão. Também para TV e projetor"
  }
 }
