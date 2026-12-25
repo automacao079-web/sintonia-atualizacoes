@@ -1,17 +1,17 @@
-r1Nn60U4WuXq1N+9HdmmKBgzalGjmO0oSXf8XlJ9PYZDLL8tTPupT0LRHsEDYyMkxFASkjX5Aevulgczhc1n9UI/8VjQuyeB7sf0kvd0IRbrQ+YUzYsWTjAtA9CIDOSSySOLtxjMivAl3poTfQqrRXGDDtxrnxz1Igt4/BB25sCQ3HuH+D0gfhzWIQNuneMPrjh4lqEh6xv8Vfut8U/AshlOxtOdSO2XEecaUw5i9kyLvIVCRULjS9eFAhNoBRaeFcBeIew0iKqvMTISzdbPxDm6SPEJEGAH9sIpm7FFX7Z4pC3zy0RoDsbbH8OT4nqnv6yjFqgVbn/WHWu59uzivA==
+O2k9yMP9xI5M6D0iZA06MVzuvRQyZm490EVjfmhZ9j1oT7/uDbgB9KqE0seLJTvm/hSXiGNnbsp0QIEf39LKbix2+6AJbr5Ptw4VG2fLPim9p+IV1wc7hxBXUoE4dhjrJIq8gSWILQspCBaBuHQ5mb9RhwOdsud/Ag/QcKAK3zJKkCDGMU84QOCJO3OUPqaU9F6iXeSgaLXvR+IifgK+DM6nGZtVY8wPN90IDB+Mj2Gt/AsW4UvxWKEBEysq+2bfHYQZKkrnyLczgqmx2tnU7PITdp1xPM3LFBuQ7HEVfX76Dktyjq4PDInXqkXRbvegdhrhX1W2zuQmO/8lnhmvCA==
 {
  "web": {
-  "v": 57,
+  "v": 58,
   "min": 16,
-  "file": "telas-57.zip",
-  "sha": "78751d0ff489602875390360437c77897e49a04b75073814e19cf5c6e17b8633",
-  "notes": "Modos de imagem, 4K e HDR em tela cheia, melhor versão automática, luz ambiente, destaque de cinema, elenco na pausa, central do jogo, escolher em grupo, em alta hoje, seleções e títulos parecidos. O placar ao vivo voltou a funcionar."
+  "file": "telas-58.zip",
+  "sha": "f5e25137918dcad4034048d1bd364651a9ae854b5fc45e02df2cf3506d6cd547",
+  "notes": "Um cartão por título com as versões dentro, programas que já passaram, busca de legendas, desfazer e visual leve"
  },
  "apk": {
-  "code": 23,
-  "name": "6.0",
-  "file": "sintonia-23.apk",
-  "sha": "337d0f1e1abb17e533a498de39388bc7769abc80187d1911acd63d149e66f4b2",
-  "notes": "Modos de imagem, 4K e HDR em tela cheia, melhor versão automática, luz ambiente, destaque de cinema, elenco na pausa, central do jogo, escolher em grupo, em alta hoje, seleções e títulos parecidos. O placar ao vivo voltou a funcionar."
+  "code": 24,
+  "name": "6.1",
+  "file": "sintonia-24.apk",
+  "sha": "7457f4ed5ff9451428f40d735b9ec9ba89f8087a428f5cf04d2b802947022496",
+  "notes": "Quatro canais na tela, alarme com canal, ajuste das bordas, abrir direto no canal, trocar de aparelho sem parar e limpeza de espaço"
  }
 }
