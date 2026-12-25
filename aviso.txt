@@ -1,17 +1,17 @@
-HUZsK+gmVrU5l3ZqxGIAAr+X2+DVycTlQ+x3d2Mgn3jPm6hdVGtdGTpu/3lBy9g/2SJUdPEpncgGQoVkP+aCxLeaW4qJA8yfRxxTEFwo0ydOCoqOpc7FCK7TnKe/sUIlvgNjwWDQg4w8H2J0h9DmuNWgX5k/FCe5gOajmDsIyWYJ1pHlDlooarQlcpcluDnFVFnZDkOJwMSQLJyCzIGFQEWRttefUUudEDN7tggCaNxjzfYrSWG/0Jm5a3VCcFXzs2B6zi6SVp69cZXE4EObMR4oxFPJcJC82YlyOfV6xl9ELVvo6jNzplNdQI+CTwkHsZSfeg5J8vkJrLPpEC9Nqg==
+aAHuVhzSDtHqAtojJxJhF90sJA9kD9HHiFiCDe2d72tpMJ21CExZA1yOqXKXPQ0boshfmEN7OS0uVvTwbrVrS1drhQZWQPQWRcBQLxeHUnEXYZIvEqszP/R6gE/i3tNrTSkvgDaP+pifrnVrJyFT8Sk37UqGt1Gem8Xzqjg51ltRxWk2mFfR+Ck1YRmRAf5LmQkNFOim4TxHMF4Csbtk9rTHxlzgS84xZZ195/T9iT2e+mOKGRT3PQpS3ONUGVCB6bYURZueAIX+ZrgMsZedaVW6AXvduIbpc2D+CupoV6Ozz07dD8cztbeY1Xh3NEyvYNwGwzDPfrSWfVxTJWaSZQ==
 {
  "web": {
-  "v": 55,
+  "v": 56,
   "min": 16,
-  "file": "telas-55.zip",
-  "sha": "fb35f0e7076f3b7182bef44d5c3ad483472af71663fbf0d9f0918e685ecadb52",
-  "notes": "Pedidos de filmes, avisos de problema, o que cada pessoa pode ver, novidades da semana, coleções, filtros, títulos por ator e sua nota"
+  "file": "telas-56.zip",
+  "sha": "4801c25fa827007f4ab63556b71bb2c8f2e3b791cc3be643c59e317bd6434e25",
+  "notes": "Ajuste da posição da tela na TV e no projetor"
  },
  "apk": {
-  "code": 21,
-  "name": "5.1",
-  "file": "sintonia-21.apk",
-  "sha": "87dbf01a04588b040c81e1ece0a161edaa76a2b3e60a30a78fd674aac190b592",
-  "notes": "Pedidos de filmes, avisos de problema, o que cada pessoa pode ver, novidades da semana, coleções, filtros, títulos por ator e sua nota. Na TV: continuar na tela inicial, protetor de tela e som surround"
+  "code": 22,
+  "name": "5.2",
+  "file": "sintonia-22.apk",
+  "sha": "f4b13c0cb9c4e23559b610fb162bfe8a333094d50b4ba4a899595aacc2ff02fd",
+  "notes": "TV e projetor abrem deitados (16:9) sozinhos"
  }
 }
