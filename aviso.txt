@@ -1,17 +1,17 @@
-aAHuVhzSDtHqAtojJxJhF90sJA9kD9HHiFiCDe2d72tpMJ21CExZA1yOqXKXPQ0boshfmEN7OS0uVvTwbrVrS1drhQZWQPQWRcBQLxeHUnEXYZIvEqszP/R6gE/i3tNrTSkvgDaP+pifrnVrJyFT8Sk37UqGt1Gem8Xzqjg51ltRxWk2mFfR+Ck1YRmRAf5LmQkNFOim4TxHMF4Csbtk9rTHxlzgS84xZZ195/T9iT2e+mOKGRT3PQpS3ONUGVCB6bYURZueAIX+ZrgMsZedaVW6AXvduIbpc2D+CupoV6Ozz07dD8cztbeY1Xh3NEyvYNwGwzDPfrSWfVxTJWaSZQ==
+r1Nn60U4WuXq1N+9HdmmKBgzalGjmO0oSXf8XlJ9PYZDLL8tTPupT0LRHsEDYyMkxFASkjX5Aevulgczhc1n9UI/8VjQuyeB7sf0kvd0IRbrQ+YUzYsWTjAtA9CIDOSSySOLtxjMivAl3poTfQqrRXGDDtxrnxz1Igt4/BB25sCQ3HuH+D0gfhzWIQNuneMPrjh4lqEh6xv8Vfut8U/AshlOxtOdSO2XEecaUw5i9kyLvIVCRULjS9eFAhNoBRaeFcBeIew0iKqvMTISzdbPxDm6SPEJEGAH9sIpm7FFX7Z4pC3zy0RoDsbbH8OT4nqnv6yjFqgVbn/WHWu59uzivA==
 {
  "web": {
-  "v": 56,
+  "v": 57,
   "min": 16,
-  "file": "telas-56.zip",
-  "sha": "4801c25fa827007f4ab63556b71bb2c8f2e3b791cc3be643c59e317bd6434e25",
-  "notes": "Ajuste da posição da tela na TV e no projetor"
+  "file": "telas-57.zip",
+  "sha": "78751d0ff489602875390360437c77897e49a04b75073814e19cf5c6e17b8633",
+  "notes": "Modos de imagem, 4K e HDR em tela cheia, melhor versão automática, luz ambiente, destaque de cinema, elenco na pausa, central do jogo, escolher em grupo, em alta hoje, seleções e títulos parecidos. O placar ao vivo voltou a funcionar."
  },
  "apk": {
-  "code": 22,
-  "name": "5.2",
-  "file": "sintonia-22.apk",
-  "sha": "f4b13c0cb9c4e23559b610fb162bfe8a333094d50b4ba4a899595aacc2ff02fd",
-  "notes": "TV e projetor abrem deitados (16:9) sozinhos"
+  "code": 23,
+  "name": "6.0",
+  "file": "sintonia-23.apk",
+  "sha": "337d0f1e1abb17e533a498de39388bc7769abc80187d1911acd63d149e66f4b2",
+  "notes": "Modos de imagem, 4K e HDR em tela cheia, melhor versão automática, luz ambiente, destaque de cinema, elenco na pausa, central do jogo, escolher em grupo, em alta hoje, seleções e títulos parecidos. O placar ao vivo voltou a funcionar."
  }
 }
