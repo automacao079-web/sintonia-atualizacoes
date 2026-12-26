@@ -1,17 +1,17 @@
-fOzUDaT2sKgm/XxnP7jJEYnAG2Zly4Hgu9nL77/CMt1+bsKv1kQ+Nb+LPuu9saOc865djhvDpqjO49Ws6w3RraJNNo6idcZ78/TKo839jq41CmCjQF32ok4enVA/OwYSPxrmxkCBoAgkYK0vxIteJR5zrwW0ZoM44sU48YH60C2p9k06IZ/Z1I1I4sOn3Fv/rYzWrHyQTs5eJE5wYL8IRSepv6bJAaWjClvbrEYaGgcQqZ+cM+Huo6qzccEOXTK/fzLCIqeB23thqdqePK184egpii5ZaxJcuzYTS+92Ucz8f+5O1c+aTTMzgpavt+z0CicbMnqrvnpEE/OE9VS2BQ==
+IE/rQopT8Mdkgju73Rm/88P0IdwpZj/9YTz8lW0rgQa+H2OF5xEIbq3M8a/0l0v3os8Wi5/jfm9ztNsnckqZDdyPBh+PAVpoYkVl10fBWuCfVJGG0UAy/AJqLe4bFPuZV5MeGmaqPa1a3s7g1maLBbtpEIMH/qRfMm7ybm4jSMIg0OApY+Bvm2RDInE97t39kcmVOlbtvYZ74LXV9EiQSLCaas9C6OUZ6rsED+DaVEeyyJ/Yj8tEbpDuP3KPfbx/MHG7BG78aUgqhSbjJpXI3QWGLXF880gTlLDWfDf/GykFiWIbd40zzvk/d4+Aq/kWYVsMfnu45W8dfbYMY0uw0g==
 {
  "web": {
-  "v": 71,
+  "v": 72,
   "min": 16,
-  "file": "telas-71.zip",
-  "sha": "e4dbb7e8cbcccbdc197473efb2580a51b4e019951a9e4dddef3dc2bd91bf4d11",
-  "notes": "O que vejo agora, sua noite, vitrine, modo simples, letras grandes, momentos marcados, episódios novos, teste do app e relatório de erros"
+  "file": "telas-72.zip",
+  "sha": "8ddde81f69b7889d874b03924fbd192d8d6da0c967e2fa38f4346e0dc01efa8f",
+  "notes": "Lupa para aproximar um lance ou detalhe: afaste dois dedos e arraste"
  },
  "apk": {
-  "code": 30,
-  "name": "7.1",
-  "file": "sintonia-30.apk",
-  "sha": "7f9c67d1ff2b1246fbabc4b03d3e98e834185cb216672c10420fe103ff6c951f",
-  "notes": "Canais ao vivo mais perto do agora e limpeza de imagem para canais de baixa qualidade"
+  "code": 31,
+  "name": "7.2",
+  "file": "sintonia-31.apk",
+  "sha": "e73feae541a7a5c7d22726a41c2ef0ab9ddb1d321c17d99ba1701d677ecd8ec5",
+  "notes": "Lupa para aproximar um lance ou detalhe: afaste dois dedos e arraste"
  }
 }
