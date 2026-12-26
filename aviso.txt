@@ -1,17 +1,17 @@
-kTm7lKx2QDqtrQz34ViPrCbSbn+pSBPDS/4qnblSG3nn8nZKfyFvOvjSs/Iv5tG8HYHkOXwZ12cUE2sct7YK/Mz3trWVNKxGzK5cZ56eX6MBM9KYHcGdaM5u8z1qtcuhkUBQomcpjUyOE9yw4cId+HXIU7JC9e8ILzvarKwMydy/xVEeHRZkBtY9vnwIY99lqVtQt0kCvrP0fkwV5KOKiXhARGuf3XTmfN/ZgEcX+tRXOiqE8gpyvS9aFqEjRAgdipHz5pn0ZP3wEjHiTGYRPMtZsmwJ4FnL+NFwBl55DzuZ1pC6cb5iKJJzPbeP1Z2TMNedOiyHYlkXjF6h+jWWkA==
+VGHL1JqDWV/9kBV5sZhAfqirB76f5L5DLbcEmJQRMRafDts1fZKzsKEuPyowgh7Tr4ZrVWUgryMGN6hfvMHVL5rLSrjtql4lxViejuXy7iMznbxzGt6p9qFdme0c5k99Y0Ro2DnlgEBINLa2thwqvGs6+bQwAc8Mi3OvnGznyOnQwKfBTvxLrZUybe8vXZNl/Wlgl7CsWPPJfswBEVMO+QJQUTgzScmcjDOrPfK+8SYkEaFDtw99ZIqgW6b/WS5ScjFaK1t7s6OBWvfqnUg41XnIXdrYE+LCz+D4U9qgn1WcUefacGwRW46i+Gip67wlHgG7TJWQksVjvP4D3nIV5Q==
 {
  "web": {
-  "v": 76,
+  "v": 77,
   "min": 16,
-  "file": "telas-76.zip",
-  "sha": "37a53c70b44a014cdf4b6a2b5aed2e2b1aafcfe3d882b25e3f1637c9da7033a7",
-  "notes": "Sons nos botões e ao concluir tarefas, transições de entrada e saída, animações mesmo com a escala do celular em zero e abertura que espera a lista carregar"
+  "file": "telas-77.zip",
+  "sha": "de94c1a26b72c6c250235c29643b4cde906175f7325d1e7b960a8184317bde7b",
+  "notes": "Puxe a tela inicial para atualizar listas e aplicativo, e as próximas atualizações pedem menos confirmação"
  },
  "apk": {
-  "code": 33,
-  "name": "7.4",
-  "file": "sintonia-33.apk",
-  "sha": "4886176d77e099938b4153e0dedc8a688cb615fc025c59a882b7114d044bc148",
-  "notes": "Nada é baixado sem você confirmar, e a cópia do ao vivo para quando você sai do app"
+  "code": 34,
+  "name": "7.5",
+  "file": "sintonia-34.apk",
+  "sha": "6bd7a2369e0cb43b9c0d40e5647905a68713784e7cb80c17f3a4d9cfbf9b8bc3",
+  "notes": "Puxe a tela inicial para atualizar listas e aplicativo, e as próximas atualizações pedem menos confirmação"
  }
 }
