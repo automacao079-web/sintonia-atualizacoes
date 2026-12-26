@@ -1,17 +1,17 @@
-GBT5pMD5Aqp/W3yUkq99fcLqZfsv599r5JOu/GScT6mR6JUGNb6FpFYHWQa4bRP2zrhStuGahaqc/bf1xnwcUVqVnVRsnQIoUphFf7kERkxjtpUfiMgdZ1rb1pg4M90VtWiuijKUsKh7ISULrJeE1wexgT6zNFJdPnMiUlTOlcVBEKgGbM/6O9LqXYXVy8QW+cA9zzHJjJCXeZMlHFF2yfY1dW9lO/HhfJF6fivpONVrwNIAqJE4U+iQjhnWujAoH2mgHuQlFI3JN/Mf/f+YVZHgE3Aeqao5EldFwvfi6cnDaWYlcxu/rN6Sq/yR5A5i62Hd0/+s8YVYrlyRk97U5Q==
+BKZbqOuM09zBz7at01W1kz1+QTKpBuRhcbU61Aj6nUTS6MMSpnIYzZQgkxC/4iZlJ0ODDnJRgetRaOyebCouXnGRxfRO+V0Q6Uzc+kroCFPgjOTz+uSGbaomp8M1frt4QCEfWdkzHhzfBtzILiGD4AAhspp7O69XTpLeB9y6dJ+nRUA26G581RsVIkEJO//e3J1y1bvjIjBFG8QkUnR3xH/+4KEzrpHw68ceLNiUSuD7WSvkBZ1LI8oEgGZvmFophhacg/Q7HG2bYjVG63vOLomszl3AELB+tUbUy0J5qgplWKWFCj6B9l0OYbsNB1TteMEH7OVPVY6LLDdkg5az3g==
 {
  "web": {
-  "v": 73,
+  "v": 74,
   "min": 16,
-  "file": "telas-73.zip",
-  "sha": "bebd7bc8b9f5a74ee22046d4fc39985186e43306ddb341b92e8d9bd8d2d7fed2",
-  "notes": "Bolão na sala, reações que voltam no mesmo minuto, ajuste por cena, organizar canais e correções para controle remoto"
+  "file": "telas-74.zip",
+  "sha": "fc7bd6ce33da0f2d3f2a417eb4e73cab8c7d5ae479857947a111540d11dea298",
+  "notes": "Nada é baixado sem você confirmar, e a cópia do ao vivo para quando você sai do app"
  },
  "apk": {
-  "code": 32,
-  "name": "7.3",
-  "file": "sintonia-32.apk",
-  "sha": "7bccae121757035065e6323ba4dd66dac583771636f607333a6baff66004861e",
-  "notes": "Bolão na sala, reações que voltam no mesmo minuto, ajuste por cena, organizar canais e correções para controle remoto"
+  "code": 33,
+  "name": "7.4",
+  "file": "sintonia-33.apk",
+  "sha": "4886176d77e099938b4153e0dedc8a688cb615fc025c59a882b7114d044bc148",
+  "notes": "Nada é baixado sem você confirmar, e a cópia do ao vivo para quando você sai do app"
  }
 }
