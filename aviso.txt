@@ -1,11 +1,11 @@
-bXbEOWV+oPWR9lKRqV6djmN7aFh1x512YkLZbXoN+b2G4OKdXG/hvv8/yGC+RjMYodVXvEEEZAasY/oFgJ5lD9e7lbTw1tZHsFwB8ZRPr0aAroYyXJdZJZkMvRdtpL/eZjf6jm6/fYC7p8wlnMcgrQlwXfoK95dTGNnZvEm2wf/NXTSyakNV3FPPzbQpTI+sh2bkNMryGq9wScuzeYsPa4Gjk5aCZf2gFFnQYXD7mZjhHZ2vXUnWDnkM+cqnMTMHAflatEriFNJQSoqECp1hNtEwULYnVApy5Aia1vfSlR6fKTGI6Gh9EgSSqm6o6pa2s3vTzHXATC8tUj8XoHplBw==
+kTm7lKx2QDqtrQz34ViPrCbSbn+pSBPDS/4qnblSG3nn8nZKfyFvOvjSs/Iv5tG8HYHkOXwZ12cUE2sct7YK/Mz3trWVNKxGzK5cZ56eX6MBM9KYHcGdaM5u8z1qtcuhkUBQomcpjUyOE9yw4cId+HXIU7JC9e8ILzvarKwMydy/xVEeHRZkBtY9vnwIY99lqVtQt0kCvrP0fkwV5KOKiXhARGuf3XTmfN/ZgEcX+tRXOiqE8gpyvS9aFqEjRAgdipHz5pn0ZP3wEjHiTGYRPMtZsmwJ4FnL+NFwBl55DzuZ1pC6cb5iKJJzPbeP1Z2TMNedOiyHYlkXjF6h+jWWkA==
 {
  "web": {
-  "v": 75,
+  "v": 76,
   "min": 16,
-  "file": "telas-75.zip",
-  "sha": "89d7712ed69d206dacf0587d2b97016321fc28cc1cd0d33a2280f8aea614f10e",
-  "notes": "Transições animadas entre as telas, toque que se espalha nos botões e mascote pulando no carregamento"
+  "file": "telas-76.zip",
+  "sha": "37a53c70b44a014cdf4b6a2b5aed2e2b1aafcfe3d882b25e3f1637c9da7033a7",
+  "notes": "Sons nos botões e ao concluir tarefas, transições de entrada e saída, animações mesmo com a escala do celular em zero e abertura que espera a lista carregar"
  },
  "apk": {
   "code": 33,
