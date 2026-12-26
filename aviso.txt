@@ -1,11 +1,11 @@
-VGHL1JqDWV/9kBV5sZhAfqirB76f5L5DLbcEmJQRMRafDts1fZKzsKEuPyowgh7Tr4ZrVWUgryMGN6hfvMHVL5rLSrjtql4lxViejuXy7iMznbxzGt6p9qFdme0c5k99Y0Ro2DnlgEBINLa2thwqvGs6+bQwAc8Mi3OvnGznyOnQwKfBTvxLrZUybe8vXZNl/Wlgl7CsWPPJfswBEVMO+QJQUTgzScmcjDOrPfK+8SYkEaFDtw99ZIqgW6b/WS5ScjFaK1t7s6OBWvfqnUg41XnIXdrYE+LCz+D4U9qgn1WcUefacGwRW46i+Gip67wlHgG7TJWQksVjvP4D3nIV5Q==
+w9f6K1iLmIkcpsNqe42m8yfbrBRY1TFRcw/lCgvjE6idav6Hlprx2exbPK2uEm+sx0U6l9ZtOywprFWqSwUolPEhQ6mmwFJxl2BJeqAthOWsR2zU08jhTIPwLx0VSVVGvcNofWt2DMb0ZZl/V3bccEa2GgrVilnzV6O7Kd7ypJ6PflM6sU+XWC2o1ZTgDDF2ViTauXWYhHZIq+peenUzSA2vQUnXt+yU5Vbel2wy1bnTJdILTjTAAHvcsV3DCpp2O5hx2rsK5auCCp10muJEUiEFJh8tZ2jmhI34SkDEwq9as4Hhh6oGB/wB0hI2pZoO06Iz7kBlC+ZZoNRCexQo3w==
 {
  "web": {
-  "v": 77,
+  "v": 78,
   "min": 16,
-  "file": "telas-77.zip",
-  "sha": "de94c1a26b72c6c250235c29643b4cde906175f7325d1e7b960a8184317bde7b",
-  "notes": "Puxe a tela inicial para atualizar listas e aplicativo, e as próximas atualizações pedem menos confirmação"
+  "file": "telas-78.zip",
+  "sha": "f52fcaaee06ead002903fe02f636f36c66eaf58c23b0c00d2f346449681bb9ff",
+  "notes": "O aviso de atualização some logo e não aparece sobre o vídeo"
  },
  "apk": {
   "code": 34,
