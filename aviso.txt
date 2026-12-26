@@ -1,11 +1,11 @@
-u06/1+zFg3YxERNpyf9klWBleNB/FuuoaAGPXf9qkzvDbBXPJaPdLhdTbdefesM4wRKRyY7b9FdeofEUjtjSXPln/SQHf0t53DO0bZEuAC9RI3wXXnpqjQ0MJxmW13UrTMcGZkrVe7hOvFncGFIas3Z9GXOnNHmOgf9kB+jAgqA3eur0rg1V7upzGo6onFG6eAP8YyOrRB2T14ODmt4JMUDjGPOZ4rxo/OOv1JVAy1i4jOEo2mBLdpAephs+hlE3QV+D4+bdSneU7MktvhqNxUsYmvm3f1eHJSXOUPQlygTvD63q1zVI1Hzy8y+ElqXRPM1dMNQBBrqU11v3isFS4Q==
+Z/bYtHfn5mlm0QXx+qVeYRuBSDAY4aYJ0V1dQwLAdXdPPP6jRgC9NCTagZWeZ/d3CGjWYLyFnu0QADWns0uOkqR/jjRUdgH2wt6+nqf/oVQcn1uRnFDWpkPSJd4Y6lS/18sMYMgk+T61Pk4VtK+om8BLNBi7Vz5ifDenv96hQNXGB3OqEjaIpYi1kAElt7htd2/u5NcU0sqAYnBBvEmyN3m3XWe1WYeidp9Lm1hijF6zR30IsAFesLV6FLNfXrrJlarEFo1ctJn0Oc00NlD0pgIuMtzoATAP+ZuB4Q8Id4iEfd9/I4zofhCmpXeoNItpCudlAn3zPsAjgpPUzMWx1g==
 {
  "web": {
-  "v": 59,
+  "v": 60,
   "min": 16,
-  "file": "telas-59.zip",
-  "sha": "5d7a636113dd9b0c472eddd834bda7a5ea9585312d0c29b10ee3b7da7858da2b",
-  "notes": "visual novo em azul e branco, atalhos e rotinas na tela inicial, tudo pode ser arrastado de lugar e o carregamento aparece em barra ou círculo"
+  "file": "telas-60.zip",
+  "sha": "7e3f3d8b497843b4b6319c5d8f1abb66c9b4705429b55027ac67c525cbb13da8",
+  "notes": "Canal indisponível pula sozinho para o próximo e sai da lista por um tempo. Quatro canais usam todas as listas. Brilho em 100% corrigido. Controles em uma tela só e nova abertura."
  },
  "apk": {
   "code": 24,
