@@ -1,11 +1,11 @@
-TxTIJHT6LsVXq4ZP4XUJa/yyF9TasXn3Wqx1N/5Q/IV9qIw6eb0jaNDQk9/WGmQLGkrHt4Yy89zWGDIZ1VyWNrR1yVHH+/83qRTpLu/BwodzAXfFyAJYxoyo1TdZUs4N/cBV6/V+HKx62U11mL3iR/IlVNxyytc5Bx78z85w6Mr6HahAnxYdQ62NdVoY9Q6xJITRzw/KUfVQCwZ3GaI70vO7fbirgNzUQf3F/MITKw8keiqLH/PWwrZjE3FDCRYY5Zj1vPE20fiwwbiOuQu3NDM2cTw+6zc+ExyG/42Tog9jYBxhuMQ7ufLvg4ymvCMf9s2hT/4zbWN3w0wAEOIT7g==
+qYtqXfpfJYmmMKBuXZSHQp5H03kJLszPxoUqSZtWiiuBo7edaUXrNFgV4Bucf/+oktxayqPtvbZjGNFcZVEHeE96t5inD7lDbQxQtUhl80Z2COix4WkuQ4oHaGLB4pVEThR0+Po4SSyeJQQWn/6AeoB/63lw/cIi6qz+8RNgBIfPrknGUBi+tw9iOfmFM6Nhe3XgDWejRIt69LD1LSziFUvrlkJCE51KvB/Xv1yxV6Jgaj5bI0iWqRR8uQZ9OjgSDiT8I03teRoC6kSm9XoYSC+/0o0f9EC5FlcTPmoBqUJLNKUpu1AZDSLcEvmZfIK941brazXOoWssY3w3TYu5EA==
 {
  "web": {
-  "v": 61,
+  "v": 62,
   "min": 16,
-  "file": "telas-61.zip",
-  "sha": "4b88fa81c5168fc450d5f0fd6333aee4407bc874651f85c615f39fa5b2200f75",
-  "notes": "Reconhece o aparelho e se ajusta a ele. Abre assim que a primeira lista chega, sem travar em 96%."
+  "file": "telas-62.zip",
+  "sha": "64c8b9391e278864a42cac1932513f8d1de64b928f0d78806d5e5e4e75069e40",
+  "notes": "Nova tela de entrada: só pedir acesso, com cores, som e brincadeiras durante a espera."
  },
  "apk": {
   "code": 25,
