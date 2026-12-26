@@ -1,11 +1,11 @@
-qYtqXfpfJYmmMKBuXZSHQp5H03kJLszPxoUqSZtWiiuBo7edaUXrNFgV4Bucf/+oktxayqPtvbZjGNFcZVEHeE96t5inD7lDbQxQtUhl80Z2COix4WkuQ4oHaGLB4pVEThR0+Po4SSyeJQQWn/6AeoB/63lw/cIi6qz+8RNgBIfPrknGUBi+tw9iOfmFM6Nhe3XgDWejRIt69LD1LSziFUvrlkJCE51KvB/Xv1yxV6Jgaj5bI0iWqRR8uQZ9OjgSDiT8I03teRoC6kSm9XoYSC+/0o0f9EC5FlcTPmoBqUJLNKUpu1AZDSLcEvmZfIK941brazXOoWssY3w3TYu5EA==
+HtNgsTZoeERv/qf0a2VT+qZmbnhIqvwJJhk1R095nWHxz4b1tpKTNqIYhvEKqIABBFmgaDnifWK5pM0qQn4rR+WL0AnQQZQYedURxa6e2zLmXCaIeI56YlnAQBWb0MDjLSUUD2hEF6greL8Enmu9ZBu39QjKjYGMgG4PRe5yv5fYYp9OlLP6xMfwC0CCwRLs1lSWDGHjftqEF91L5F2mfCmpNnMu1QYdC9HOqRp7fyZKfgArGBrl783eFdIFq/DXldP2Jgc+4hqiv+Yv7/Ow1WmrfOv8S/LDGlGrZzVLx+iYW2TSD2Xv0ua/Ya30yTfHBdosCTQLWa0V6wKMoh5NfQ==
 {
  "web": {
-  "v": 62,
+  "v": 63,
   "min": 16,
-  "file": "telas-62.zip",
-  "sha": "64c8b9391e278864a42cac1932513f8d1de64b928f0d78806d5e5e4e75069e40",
-  "notes": "Nova tela de entrada: só pedir acesso, com cores, som e brincadeiras durante a espera."
+  "file": "telas-63.zip",
+  "sha": "9acb95ef9f1d492e4d9e2a063acf22c1611f0266f1037ae63a9bb32adf3e6156",
+  "notes": "Nova tela de entrada: só pedir acesso, com cores, som e brincadeiras durante a espera. A lista principal volta sozinha depois de ficar fora do ar."
  },
  "apk": {
   "code": 25,
