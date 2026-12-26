@@ -1,17 +1,17 @@
-Il066UbY+kaBo2Oka5KWkZ0fI1kizwaMANMNPQvEEcPa5hSa+BuxOwQkQxZMPlbF5irLBy5BM2qgJ/HGZRrevBSsxqmvDcIjGbJfvDbAIe+p3FF0e6+Hr8JNC5/P5nekpZs0dez22mKBPECuDDMiIrChz9j6yZeKVcHiGbz10PucHfVZ/TjCAMEEq+dwjb0yglvYyIdKUeQnEmWo+kLdhAYL3iKzMsra8EuL24Abr6x5KGmaKMl0DGJQrgBmjqn3e+szpItlKCDHAr2oQJgd06JN6KvYBxOsmEa/BXBNRUxZdTLi6ZUV6JEaOO08NFCV36rC59LMdOpECwEaiBhBSQ==
+rrTG0mP+lHh4Zw4K6n8Y9/AT4633ChDsBK1oj/TQ3u0eLI63ZJonOM+C/5V+H61/P8uDd64Nd2dDZV15N2eqp6YxWpg8sQlb5WxJlk2CK5NDnND9P3+hPciEHy1tKGGvPnH8VU6+Yv8E3fTGo/l0jpm6VRqkd7MRMOX2PYlVFPjIi2Z3fsX0jIhgFOCjbcDzdR9J+8jtMLcZkZCzOTK13qJyZHoPRX0FHndsGUHtWQpVASzo7oARAlojSGrM8+kjwIfHmOE6CxQWgfQCW4YzzxgDWwFNYBLT2iYXy3BmNEqF6LhhFzzHOBMFyGvHrGkkxsX3U3dtna4nvNl85vJ+DA==
 {
  "web": {
-  "v": 67,
+  "v": 68,
   "min": 16,
-  "file": "telas-67.zip",
-  "sha": "c02ea94154eb6ebe523c2bfbd35ab2be37b004d2823f6235d4d034ac69e933ce",
-  "notes": "Guia rápido no vídeo, meus grupos de canais, conquistas, velocidade das listas, sagas pela história e tempo de tela infantil"
+  "file": "telas-68.zip",
+  "sha": "f9154c925e7debdbdac28d6718a0f88cfa55d109a1e16552fa0bcf053785b61e",
+  "notes": "Falar sem abrir a janela do Google, downloads de madrugada, capas que se movem, canais que escolhem a fonte mais estável e ficha dos filmes para quem você autoriza"
  },
  "apk": {
-  "code": 28,
-  "name": "6.7",
-  "file": "sintonia-28.apk",
-  "sha": "14172fd42c1c1213666289f983e35e4810402b0f41f5d6e2d2f388c23fa7a6e3",
-  "notes": "Agora o app se chama PlayTv: abertura 3D com o mascote Pipo, assistente por voz ou texto, controle por gestos, pausa quando você sai e modo econômico"
+  "code": 29,
+  "name": "6.9",
+  "file": "sintonia-29.apk",
+  "sha": "f78ae1cfbc32bb5b6fe61467c05b71ceec54aff621f5306f60557fe635bb7117",
+  "notes": "Falar sem abrir a janela do Google, downloads de madrugada, capas que se movem, canais que escolhem a fonte mais estável e ficha dos filmes para quem você autoriza"
  }
 }
