@@ -1,17 +1,17 @@
-pLecy0yxVg7CIS7ObAQzG/vBCcx/bP6onGJU1cWYTCBJWI1Vgs68ATpcqS8WmKkbVPWzOxm/VYBbzVYHPLEW+U1iQz5fIkha565aSEfQym9vSsNfTpHb1rEAVz/0Ij3q2ngV83/Iw7EqIFRo+0dB9M1NZBT7a6emAO34misv0AMsm3h5I63NB5VrnzYd1CykRyuYAgxn5xnwD7K8nQg7TsO/QW1j2PVkpHEUAFRursVTR0WpWovOy/nXpZ2QrxwJvDHRdAWh0D8t40GhqTMge43ZNFxQpJ37WWnCqazh+wFU/oMXWtb3hIutYXg8wf7VGl6JQSBWbfDwBzGuqA+Xfw==
+E4aESi8s4Pf0WRGGE2MvECg8WlxmzEOmcR3n2DXGMpMiIU5zJMJmAep10vXf7eHnT7zecwrhwF6tWNhcLRfzTsNpLKOZHyPPp/RKx3WtwU9glOGCeg+EvT71QgmglvYkvmXwi/f2jyZeRx7y6/8UEWL5dgsBtCkH1Zh9+lwC6MfW0YyLRvzNpIzdyNAQ1L4J1BhUI3vqastyO6BhSvkGLKOJCSaW13bG+s316iQbHnz1xU6bQlP2xMj7Mr8In4SC0Ve2Ig1Lqr1skGvixioHPnGrFL2HjkEdCwYdxn9cXmtusvg5qpp3gFC2cVsiw63X5cSOFJ2yIILNaTwy8Kj6Pw==
 {
  "web": {
-  "v": 64,
+  "v": 66,
   "min": 16,
-  "file": "telas-64.zip",
-  "sha": "5e8c442a11eb7cd40f3309bb9ba00457839c1e29e0caa366cf133adeaa632fb7",
-  "notes": "Telas mais limpas para quem recebe acesso e correção de um erro ao abrir o app."
+  "file": "telas-66.zip",
+  "sha": "148788a0247bf2127d6d91254e4d231d5d50f866b45c105f6d47a6893edc536f",
+  "notes": "Novo nome PlayTv, abertura 3D com o Pipo, assistente, gestos e modo econômico"
  },
  "apk": {
-  "code": 25,
-  "name": "6.2",
-  "file": "sintonia-25.apk",
-  "sha": "34fc6cf5e85712381187125cda1071234f50aa55fd24215d1d4a8c7bb1d6b228",
-  "notes": "Mais leve em celulares simples: reconhece o modelo, abre na primeira lista e se recupera sozinho quando falta memória"
+  "code": 28,
+  "name": "6.7",
+  "file": "sintonia-28.apk",
+  "sha": "14172fd42c1c1213666289f983e35e4810402b0f41f5d6e2d2f388c23fa7a6e3",
+  "notes": "Agora o app se chama PlayTv: abertura 3D com o mascote Pipo, assistente por voz ou texto, controle por gestos, pausa quando você sai e modo econômico"
  }
 }

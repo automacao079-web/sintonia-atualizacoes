@@ -1,4 +1,4 @@
-# Atualizações do Sintonia
+# Atualizações do PlayTv
 
 Arquivos que o aplicativo baixa para se atualizar. O aplicativo é um reprodutor de listas e vem vazio: não inclui listas, canais nem filmes.
 
