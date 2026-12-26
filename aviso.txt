@@ -1,11 +1,11 @@
-uE1ocwviTyH6KwQz5p9iemBOccZ3CiPrqqhdK9A9iCZPh9opRTh0/BUol/BBsiNw8d+3yLbp1YrOz1YzLuLX35T/YHW85uQ7Q+1LRaGJad62/Lye8cwwqIJAXyCJ6DHee9iBVV/KN7QN7hqk4otF5p5QjAcAOxTatx+e0Oz3cZvf2t6pFoEcebJTzyVpV5ahrOkAp96uQMOEdKTfj7HJxd7r6kAcxWUAGibbXnDNhdz+D/timvS+kfDevStI+c1qGBE61AVlhqFWTBPxwR8PEJG+RQdqZ+iz/SOG/n3IaF2F8d3yE2G8e6aARhSoBguK0NrOQ0RDgGPhyV5jPw7DhA==
+fOzUDaT2sKgm/XxnP7jJEYnAG2Zly4Hgu9nL77/CMt1+bsKv1kQ+Nb+LPuu9saOc865djhvDpqjO49Ws6w3RraJNNo6idcZ78/TKo839jq41CmCjQF32ok4enVA/OwYSPxrmxkCBoAgkYK0vxIteJR5zrwW0ZoM44sU48YH60C2p9k06IZ/Z1I1I4sOn3Fv/rYzWrHyQTs5eJE5wYL8IRSepv6bJAaWjClvbrEYaGgcQqZ+cM+Huo6qzccEOXTK/fzLCIqeB23thqdqePK184egpii5ZaxJcuzYTS+92Ucz8f+5O1c+aTTMzgpavt+z0CicbMnqrvnpEE/OE9VS2BQ==
 {
  "web": {
-  "v": 70,
+  "v": 71,
   "min": 16,
-  "file": "telas-70.zip",
-  "sha": "0d20f76c87f810c5e4bf72157ecf73bb710932e1fb2743edbc34b73fc8f9dfbb",
-  "notes": "Canais ao vivo mais perto do agora e limpeza de imagem para canais de baixa qualidade"
+  "file": "telas-71.zip",
+  "sha": "e4dbb7e8cbcccbdc197473efb2580a51b4e019951a9e4dddef3dc2bd91bf4d11",
+  "notes": "O que vejo agora, sua noite, vitrine, modo simples, letras grandes, momentos marcados, episódios novos, teste do app e relatório de erros"
  },
  "apk": {
   "code": 30,
