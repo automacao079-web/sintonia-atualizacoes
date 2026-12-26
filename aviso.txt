@@ -1,17 +1,17 @@
-Z/bYtHfn5mlm0QXx+qVeYRuBSDAY4aYJ0V1dQwLAdXdPPP6jRgC9NCTagZWeZ/d3CGjWYLyFnu0QADWns0uOkqR/jjRUdgH2wt6+nqf/oVQcn1uRnFDWpkPSJd4Y6lS/18sMYMgk+T61Pk4VtK+om8BLNBi7Vz5ifDenv96hQNXGB3OqEjaIpYi1kAElt7htd2/u5NcU0sqAYnBBvEmyN3m3XWe1WYeidp9Lm1hijF6zR30IsAFesLV6FLNfXrrJlarEFo1ctJn0Oc00NlD0pgIuMtzoATAP+ZuB4Q8Id4iEfd9/I4zofhCmpXeoNItpCudlAn3zPsAjgpPUzMWx1g==
+TxTIJHT6LsVXq4ZP4XUJa/yyF9TasXn3Wqx1N/5Q/IV9qIw6eb0jaNDQk9/WGmQLGkrHt4Yy89zWGDIZ1VyWNrR1yVHH+/83qRTpLu/BwodzAXfFyAJYxoyo1TdZUs4N/cBV6/V+HKx62U11mL3iR/IlVNxyytc5Bx78z85w6Mr6HahAnxYdQ62NdVoY9Q6xJITRzw/KUfVQCwZ3GaI70vO7fbirgNzUQf3F/MITKw8keiqLH/PWwrZjE3FDCRYY5Zj1vPE20fiwwbiOuQu3NDM2cTw+6zc+ExyG/42Tog9jYBxhuMQ7ufLvg4ymvCMf9s2hT/4zbWN3w0wAEOIT7g==
 {
  "web": {
-  "v": 60,
+  "v": 61,
   "min": 16,
-  "file": "telas-60.zip",
-  "sha": "7e3f3d8b497843b4b6319c5d8f1abb66c9b4705429b55027ac67c525cbb13da8",
-  "notes": "Canal indisponível pula sozinho para o próximo e sai da lista por um tempo. Quatro canais usam todas as listas. Brilho em 100% corrigido. Controles em uma tela só e nova abertura."
+  "file": "telas-61.zip",
+  "sha": "4b88fa81c5168fc450d5f0fd6333aee4407bc874651f85c615f39fa5b2200f75",
+  "notes": "Reconhece o aparelho e se ajusta a ele. Abre assim que a primeira lista chega, sem travar em 96%."
  },
  "apk": {
-  "code": 24,
-  "name": "6.1",
-  "file": "sintonia-24.apk",
-  "sha": "7457f4ed5ff9451428f40d735b9ec9ba89f8087a428f5cf04d2b802947022496",
-  "notes": "Quatro canais na tela, alarme com canal, ajuste das bordas, abrir direto no canal, trocar de aparelho sem parar e limpeza de espaço"
+  "code": 25,
+  "name": "6.2",
+  "file": "sintonia-25.apk",
+  "sha": "34fc6cf5e85712381187125cda1071234f50aa55fd24215d1d4a8c7bb1d6b228",
+  "notes": "Mais leve em celulares simples: reconhece o modelo, abre na primeira lista e se recupera sozinho quando falta memória"
  }
 }
