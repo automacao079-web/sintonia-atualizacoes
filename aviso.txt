@@ -1,11 +1,11 @@
-rrTG0mP+lHh4Zw4K6n8Y9/AT4633ChDsBK1oj/TQ3u0eLI63ZJonOM+C/5V+H61/P8uDd64Nd2dDZV15N2eqp6YxWpg8sQlb5WxJlk2CK5NDnND9P3+hPciEHy1tKGGvPnH8VU6+Yv8E3fTGo/l0jpm6VRqkd7MRMOX2PYlVFPjIi2Z3fsX0jIhgFOCjbcDzdR9J+8jtMLcZkZCzOTK13qJyZHoPRX0FHndsGUHtWQpVASzo7oARAlojSGrM8+kjwIfHmOE6CxQWgfQCW4YzzxgDWwFNYBLT2iYXy3BmNEqF6LhhFzzHOBMFyGvHrGkkxsX3U3dtna4nvNl85vJ+DA==
+KfdkyBdfbHqpyp7Ctq4mf+NPHwORSOJz47DUWEUYqEC0MyQSOqIHiTmHMWJh6V/Th7rIByiO704qJ/nCIbjiUS9XJ/IRAnQk6yQb0CZto0F4o3eMgh7Mu2cTlCK9nfVdx9JwNUxtZJYo7IwU/GhbqAUVqlI5TeAQhTsHN7cAvNfhfn+dzwdUavH7Z8ouZYSUVcXOMsnMM8LUC19PG+O6Wicm/pyL3lPJM+uw/kB+vjQo1vf947BHpx+R/m8KYZvX69FUtsxg4wsHPpbnpK7V6jy+25zOpY3NX1/VcPJshVmtd+u/xH86Jpdp+dwbFVw1w+goE9Wj3UMlEKMhy53+8w==
 {
  "web": {
-  "v": 68,
+  "v": 69,
   "min": 16,
-  "file": "telas-68.zip",
-  "sha": "f9154c925e7debdbdac28d6718a0f88cfa55d109a1e16552fa0bcf053785b61e",
-  "notes": "Falar sem abrir a janela do Google, downloads de madrugada, capas que se movem, canais que escolhem a fonte mais estável e ficha dos filmes para quem você autoriza"
+  "file": "telas-69.zip",
+  "sha": "1b129740c19357e5c10ad450f24fee1e5ed506f60d93751c41c0dd36b1a1fd23",
+  "notes": "Mapa de canais ao vivo por assunto e vigia de estabilidade, que troca a fonte do canal antes de travar"
  },
  "apk": {
   "code": 29,
