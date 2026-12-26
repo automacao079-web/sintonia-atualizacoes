@@ -1,17 +1,17 @@
-KfdkyBdfbHqpyp7Ctq4mf+NPHwORSOJz47DUWEUYqEC0MyQSOqIHiTmHMWJh6V/Th7rIByiO704qJ/nCIbjiUS9XJ/IRAnQk6yQb0CZto0F4o3eMgh7Mu2cTlCK9nfVdx9JwNUxtZJYo7IwU/GhbqAUVqlI5TeAQhTsHN7cAvNfhfn+dzwdUavH7Z8ouZYSUVcXOMsnMM8LUC19PG+O6Wicm/pyL3lPJM+uw/kB+vjQo1vf947BHpx+R/m8KYZvX69FUtsxg4wsHPpbnpK7V6jy+25zOpY3NX1/VcPJshVmtd+u/xH86Jpdp+dwbFVw1w+goE9Wj3UMlEKMhy53+8w==
+uE1ocwviTyH6KwQz5p9iemBOccZ3CiPrqqhdK9A9iCZPh9opRTh0/BUol/BBsiNw8d+3yLbp1YrOz1YzLuLX35T/YHW85uQ7Q+1LRaGJad62/Lye8cwwqIJAXyCJ6DHee9iBVV/KN7QN7hqk4otF5p5QjAcAOxTatx+e0Oz3cZvf2t6pFoEcebJTzyVpV5ahrOkAp96uQMOEdKTfj7HJxd7r6kAcxWUAGibbXnDNhdz+D/timvS+kfDevStI+c1qGBE61AVlhqFWTBPxwR8PEJG+RQdqZ+iz/SOG/n3IaF2F8d3yE2G8e6aARhSoBguK0NrOQ0RDgGPhyV5jPw7DhA==
 {
  "web": {
-  "v": 69,
+  "v": 70,
   "min": 16,
-  "file": "telas-69.zip",
-  "sha": "1b129740c19357e5c10ad450f24fee1e5ed506f60d93751c41c0dd36b1a1fd23",
-  "notes": "Mapa de canais ao vivo por assunto e vigia de estabilidade, que troca a fonte do canal antes de travar"
+  "file": "telas-70.zip",
+  "sha": "0d20f76c87f810c5e4bf72157ecf73bb710932e1fb2743edbc34b73fc8f9dfbb",
+  "notes": "Canais ao vivo mais perto do agora e limpeza de imagem para canais de baixa qualidade"
  },
  "apk": {
-  "code": 29,
-  "name": "6.9",
-  "file": "sintonia-29.apk",
-  "sha": "f78ae1cfbc32bb5b6fe61467c05b71ceec54aff621f5306f60557fe635bb7117",
-  "notes": "Falar sem abrir a janela do Google, downloads de madrugada, capas que se movem, canais que escolhem a fonte mais estável e ficha dos filmes para quem você autoriza"
+  "code": 30,
+  "name": "7.1",
+  "file": "sintonia-30.apk",
+  "sha": "7f9c67d1ff2b1246fbabc4b03d3e98e834185cb216672c10420fe103ff6c951f",
+  "notes": "Canais ao vivo mais perto do agora e limpeza de imagem para canais de baixa qualidade"
  }
 }
