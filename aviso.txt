@@ -1,11 +1,11 @@
-E4aESi8s4Pf0WRGGE2MvECg8WlxmzEOmcR3n2DXGMpMiIU5zJMJmAep10vXf7eHnT7zecwrhwF6tWNhcLRfzTsNpLKOZHyPPp/RKx3WtwU9glOGCeg+EvT71QgmglvYkvmXwi/f2jyZeRx7y6/8UEWL5dgsBtCkH1Zh9+lwC6MfW0YyLRvzNpIzdyNAQ1L4J1BhUI3vqastyO6BhSvkGLKOJCSaW13bG+s316iQbHnz1xU6bQlP2xMj7Mr8In4SC0Ve2Ig1Lqr1skGvixioHPnGrFL2HjkEdCwYdxn9cXmtusvg5qpp3gFC2cVsiw63X5cSOFJ2yIILNaTwy8Kj6Pw==
+Il066UbY+kaBo2Oka5KWkZ0fI1kizwaMANMNPQvEEcPa5hSa+BuxOwQkQxZMPlbF5irLBy5BM2qgJ/HGZRrevBSsxqmvDcIjGbJfvDbAIe+p3FF0e6+Hr8JNC5/P5nekpZs0dez22mKBPECuDDMiIrChz9j6yZeKVcHiGbz10PucHfVZ/TjCAMEEq+dwjb0yglvYyIdKUeQnEmWo+kLdhAYL3iKzMsra8EuL24Abr6x5KGmaKMl0DGJQrgBmjqn3e+szpItlKCDHAr2oQJgd06JN6KvYBxOsmEa/BXBNRUxZdTLi6ZUV6JEaOO08NFCV36rC59LMdOpECwEaiBhBSQ==
 {
  "web": {
-  "v": 66,
+  "v": 67,
   "min": 16,
-  "file": "telas-66.zip",
-  "sha": "148788a0247bf2127d6d91254e4d231d5d50f866b45c105f6d47a6893edc536f",
-  "notes": "Novo nome PlayTv, abertura 3D com o Pipo, assistente, gestos e modo econômico"
+  "file": "telas-67.zip",
+  "sha": "c02ea94154eb6ebe523c2bfbd35ab2be37b004d2823f6235d4d034ac69e933ce",
+  "notes": "Guia rápido no vídeo, meus grupos de canais, conquistas, velocidade das listas, sagas pela história e tempo de tela infantil"
  },
  "apk": {
   "code": 28,
