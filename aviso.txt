@@ -1,17 +1,17 @@
-IE/rQopT8Mdkgju73Rm/88P0IdwpZj/9YTz8lW0rgQa+H2OF5xEIbq3M8a/0l0v3os8Wi5/jfm9ztNsnckqZDdyPBh+PAVpoYkVl10fBWuCfVJGG0UAy/AJqLe4bFPuZV5MeGmaqPa1a3s7g1maLBbtpEIMH/qRfMm7ybm4jSMIg0OApY+Bvm2RDInE97t39kcmVOlbtvYZ74LXV9EiQSLCaas9C6OUZ6rsED+DaVEeyyJ/Yj8tEbpDuP3KPfbx/MHG7BG78aUgqhSbjJpXI3QWGLXF880gTlLDWfDf/GykFiWIbd40zzvk/d4+Aq/kWYVsMfnu45W8dfbYMY0uw0g==
+GBT5pMD5Aqp/W3yUkq99fcLqZfsv599r5JOu/GScT6mR6JUGNb6FpFYHWQa4bRP2zrhStuGahaqc/bf1xnwcUVqVnVRsnQIoUphFf7kERkxjtpUfiMgdZ1rb1pg4M90VtWiuijKUsKh7ISULrJeE1wexgT6zNFJdPnMiUlTOlcVBEKgGbM/6O9LqXYXVy8QW+cA9zzHJjJCXeZMlHFF2yfY1dW9lO/HhfJF6fivpONVrwNIAqJE4U+iQjhnWujAoH2mgHuQlFI3JN/Mf/f+YVZHgE3Aeqao5EldFwvfi6cnDaWYlcxu/rN6Sq/yR5A5i62Hd0/+s8YVYrlyRk97U5Q==
 {
  "web": {
-  "v": 72,
+  "v": 73,
   "min": 16,
-  "file": "telas-72.zip",
-  "sha": "8ddde81f69b7889d874b03924fbd192d8d6da0c967e2fa38f4346e0dc01efa8f",
-  "notes": "Lupa para aproximar um lance ou detalhe: afaste dois dedos e arraste"
+  "file": "telas-73.zip",
+  "sha": "bebd7bc8b9f5a74ee22046d4fc39985186e43306ddb341b92e8d9bd8d2d7fed2",
+  "notes": "Bolão na sala, reações que voltam no mesmo minuto, ajuste por cena, organizar canais e correções para controle remoto"
  },
  "apk": {
-  "code": 31,
-  "name": "7.2",
-  "file": "sintonia-31.apk",
-  "sha": "e73feae541a7a5c7d22726a41c2ef0ab9ddb1d321c17d99ba1701d677ecd8ec5",
-  "notes": "Lupa para aproximar um lance ou detalhe: afaste dois dedos e arraste"
+  "code": 32,
+  "name": "7.3",
+  "file": "sintonia-32.apk",
+  "sha": "7bccae121757035065e6323ba4dd66dac583771636f607333a6baff66004861e",
+  "notes": "Bolão na sala, reações que voltam no mesmo minuto, ajuste por cena, organizar canais e correções para controle remoto"
  }
 }
