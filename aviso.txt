@@ -1,11 +1,11 @@
-O2k9yMP9xI5M6D0iZA06MVzuvRQyZm490EVjfmhZ9j1oT7/uDbgB9KqE0seLJTvm/hSXiGNnbsp0QIEf39LKbix2+6AJbr5Ptw4VG2fLPim9p+IV1wc7hxBXUoE4dhjrJIq8gSWILQspCBaBuHQ5mb9RhwOdsud/Ag/QcKAK3zJKkCDGMU84QOCJO3OUPqaU9F6iXeSgaLXvR+IifgK+DM6nGZtVY8wPN90IDB+Mj2Gt/AsW4UvxWKEBEysq+2bfHYQZKkrnyLczgqmx2tnU7PITdp1xPM3LFBuQ7HEVfX76Dktyjq4PDInXqkXRbvegdhrhX1W2zuQmO/8lnhmvCA==
+u06/1+zFg3YxERNpyf9klWBleNB/FuuoaAGPXf9qkzvDbBXPJaPdLhdTbdefesM4wRKRyY7b9FdeofEUjtjSXPln/SQHf0t53DO0bZEuAC9RI3wXXnpqjQ0MJxmW13UrTMcGZkrVe7hOvFncGFIas3Z9GXOnNHmOgf9kB+jAgqA3eur0rg1V7upzGo6onFG6eAP8YyOrRB2T14ODmt4JMUDjGPOZ4rxo/OOv1JVAy1i4jOEo2mBLdpAephs+hlE3QV+D4+bdSneU7MktvhqNxUsYmvm3f1eHJSXOUPQlygTvD63q1zVI1Hzy8y+ElqXRPM1dMNQBBrqU11v3isFS4Q==
 {
  "web": {
-  "v": 58,
+  "v": 59,
   "min": 16,
-  "file": "telas-58.zip",
-  "sha": "f5e25137918dcad4034048d1bd364651a9ae854b5fc45e02df2cf3506d6cd547",
-  "notes": "Um cartão por título com as versões dentro, programas que já passaram, busca de legendas, desfazer e visual leve"
+  "file": "telas-59.zip",
+  "sha": "5d7a636113dd9b0c472eddd834bda7a5ea9585312d0c29b10ee3b7da7858da2b",
+  "notes": "visual novo em azul e branco, atalhos e rotinas na tela inicial, tudo pode ser arrastado de lugar e o carregamento aparece em barra ou círculo"
  },
  "apk": {
   "code": 24,
