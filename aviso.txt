@@ -1,11 +1,11 @@
-CTgjFrFaJVAd+SLxIApn5nXES7pwSD294msizYXx7/zB1um9SyLpYHwlxfJiIgaaBFXf/f5SgySV0FYRsbAgq3e8VoY+a2nXCjnmbpxVfWqh7KKbdFse1CJTZy6HvHwRAEHR7Miwb2NBFDhvK/uzL4Dnc9pgz6T/Y3oxcfAPtDGlbM+v0FFpu10zo1IZl0DsJIJZfn9nAcXsnzKCduXWfpCABc9bgSJmyRqsAIS7IOai4x/s1jXnvNxDO0oQXOwhyx2P+hsRE3FnRL9z3ijVWYbSvyFvlETqvkuiEX3kayEdP68sr/wtoffdYwLWFRXHvp88BPZqIhv/joj3frFPLg==
+FChiPWgtpFJnQgw6+bJ+xelVqF6xpq1dnA9ZBkrhv1c1tN8uoPLPAnlgDlCEOhTrXMf3kmBXYQc8/Qc8paDt4MlfLCly7hFkbAg/DfxiqHB3N8GtOxGYF/1UUFz+qx238blpsJBCh74/vtdjc4lG9qnw9AD/TEQd09TCNBM+yhgip1IQKW6nZ41yDZXHVoDQ9yT5VkNsoO5ve46QFZVWCCPV0qywP7lOJzsJKNa87g8gv0rli3FeFrv1GJB25dCNd8P7jfdEC3W9tgQsnHEf7hZjv/XhZ98MFhtW4Acwxj3MFnr6yQ+7vGL2NZLiOi5mPPzWxsBq0FyrU7CwXuhnWg==
 {
  "web": {
-  "v": 79,
+  "v": 80,
   "min": 16,
-  "file": "telas-79.zip",
-  "sha": "6c48610e2abc0da40f664dc0f383c98ac00a2fd11bed6d2f5275b6a68ed65659",
-  "notes": "Animacoes novas: vitrine curva no inicio, luz e ondas nos menus"
+  "file": "telas-80.zip",
+  "sha": "3662743dd96c1d8978b9d7f12c4068fa1f8dfcab465071b64206b365553414de",
+  "notes": "Imersao: fundo com a cor da capa, entrada no escuro e retomada suave"
  },
  "apk": {
   "code": 34,
