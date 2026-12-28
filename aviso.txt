@@ -1,11 +1,11 @@
-w9f6K1iLmIkcpsNqe42m8yfbrBRY1TFRcw/lCgvjE6idav6Hlprx2exbPK2uEm+sx0U6l9ZtOywprFWqSwUolPEhQ6mmwFJxl2BJeqAthOWsR2zU08jhTIPwLx0VSVVGvcNofWt2DMb0ZZl/V3bccEa2GgrVilnzV6O7Kd7ypJ6PflM6sU+XWC2o1ZTgDDF2ViTauXWYhHZIq+peenUzSA2vQUnXt+yU5Vbel2wy1bnTJdILTjTAAHvcsV3DCpp2O5hx2rsK5auCCp10muJEUiEFJh8tZ2jmhI34SkDEwq9as4Hhh6oGB/wB0hI2pZoO06Iz7kBlC+ZZoNRCexQo3w==
+CTgjFrFaJVAd+SLxIApn5nXES7pwSD294msizYXx7/zB1um9SyLpYHwlxfJiIgaaBFXf/f5SgySV0FYRsbAgq3e8VoY+a2nXCjnmbpxVfWqh7KKbdFse1CJTZy6HvHwRAEHR7Miwb2NBFDhvK/uzL4Dnc9pgz6T/Y3oxcfAPtDGlbM+v0FFpu10zo1IZl0DsJIJZfn9nAcXsnzKCduXWfpCABc9bgSJmyRqsAIS7IOai4x/s1jXnvNxDO0oQXOwhyx2P+hsRE3FnRL9z3ijVWYbSvyFvlETqvkuiEX3kayEdP68sr/wtoffdYwLWFRXHvp88BPZqIhv/joj3frFPLg==
 {
  "web": {
-  "v": 78,
+  "v": 79,
   "min": 16,
-  "file": "telas-78.zip",
-  "sha": "f52fcaaee06ead002903fe02f636f36c66eaf58c23b0c00d2f346449681bb9ff",
-  "notes": "O aviso de atualização some logo e não aparece sobre o vídeo"
+  "file": "telas-79.zip",
+  "sha": "6c48610e2abc0da40f664dc0f383c98ac00a2fd11bed6d2f5275b6a68ed65659",
+  "notes": "Animacoes novas: vitrine curva no inicio, luz e ondas nos menus"
  },
  "apk": {
   "code": 34,
