@@ -1,17 +1,17 @@
-RasItE2c3b8z5k5zzddEWHpcAAHorFH6HFFC6PlDWEj4TbSk8noee3JrL9ocDiv47Kvt4x1Z/nGxgP/GeGxvx0J+6ffoJ7bSgEXuX2hpxoYVLCIolh0Cw9YpIIS8d3Mk0rCfJhCOlV14aM5Ul2cN+1QbgcZs7CMrRn3yFuOtfffuLuvM8IEN6bOGC7ByzRhkipTBfpEzRmesjhz+KgM5JnAv11/p/9PtrYGCkkAzBs9nJnAb/EUr5x6U101Tin3ZzqgcgFw0tYxzBR2yAI9JgE8Li+EERs9aOg7//v1O7jp2j/oNqjUBtrA2HWPGgJTBeVvsyqIJ/hdorOxmYPzK5w==
+RZKjdVt2MnUz9vvuye3JPZviJlBVFQhfQRfqQ05iKIOzFWP8Mp+JUUS1Bd+BGtICnxxx0LpV1wop8KHvCNFYv7oSB68BPdcaVQzOnjkSYfWiCQYoI5xUxuaCHr8jDMeEhpH8rHeUUbUvFOqSPOn7YjGlpKWI6Sdpbrt9VvQAgQdY/app6wi72XLDGmFM27XCvUADIqRk1B2e87bPaMsJR4ac2yiDFFad15EF/Y9kh3whxK7pu+2Yelvs1FAldat7IsAi/VlId1s6sAlGj3PQS39MSNYvFOH+D1BI5YFaRaomPl6sAsw2bu5Dv8NdGkCqN5/cDMVVjta8YuedJ6bLEA==
 {
  "web": {
-  "v": 87,
+  "v": 88,
   "min": 16,
-  "file": "telas-87.zip",
-  "sha": "c2d0538fd8c47b0c8979fb2b40c26ce1289dfe208261f0106877b2bd5d18139b",
-  "notes": "Letras e contraste melhores, balão do Pipo corrigido, relatório de falhas"
+  "file": "telas-88.zip",
+  "sha": "8cda6561726f132e57a9d34ba836d4c27c82d6098fb5d4ae320bb85c56380d7b",
+  "notes": "Estádio 3D, torcida na sala, quiz e rabiscar o lance"
  },
  "apk": {
-  "code": 40,
-  "name": "9.0",
-  "file": "sintonia-40.apk",
-  "sha": "5fcc8d33fdc53550c89cc2716c64ba393e6a792201bb7e00bf6c91fbfe494175",
-  "notes": "Pular intervalos e capítulos nas gravações, busca por fala, assistir junto sem internet, som no carro, relatório de falhas e leitor de tela"
+  "code": 41,
+  "name": "10.0",
+  "file": "sintonia-41.apk",
+  "sha": "7db39f7df5e658d0e43c51b2cdfa2bdbe9c4948313578d09528fb29f10e01e0f",
+  "notes": "Estádio 3D, torcida na sala, papel de parede vivo, quiz, rabiscar o lance e controle de videogame"
  }
 }
