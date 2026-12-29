@@ -1,17 +1,17 @@
-LiR9EU9RUHMf65FxWPx9NlDM6Wz2kduKiVX57+suBnByAh3oTcMftp2dNn6j0WbGAekfrm9x2tG8tPKtpG0+SKdTTSmcPlsANOvH7mRfMISnPvJwP7cFgXG2R85PGdVKbCHP2nk8sYXP3xCXgYgMvJ5+VMPyF/vhFrF4kpmNkKtsk9nVfDrNEoxBu6ypxQ3GIh042GT6WrTbuXbMYb4Y6eZus44yIXhz4M45z07IhfDBAcZBJzH8ugbB63JDFc3CqfgRFXR3Kb6dnqeW/hA19aSI4sJNoqnyJYp0oJaW/F3v9mai5xAPfX1p7JDe2CDkebk0+9Yi+xA6wjLeL3HFcA==
+BoMq+k1xbHY+IvCWgiPYaLLQt9Sns9BgFMuQaV/gpPm4tEtIr7+XbsjWzd4BfqUlXVhuYfml95n/Jl/kKjODB1OSEF77fDML1+Bxx0hLos5aOZqXxYUnMSA9FOs6dJYD7Ar1HGfOhEwd2hZut3XfLXsrxCJM7v+vjq4O3ZyyvkaIgPhZJgnLARBlitRKZEhgj1nlMcYpvMHhrWE5X/uUl7LQPFnBLx58+wrD8zCeDExmiN5RbyRcdM0PZNsKdx6DGgvxBOXVpixUCsdTs7ZYHePz+8fOmdfxQCx/vGOYFbnWMQEje+dNWoOdDW2GtqhAHRu4FukwL2uGkPScGqC4Ew==
 {
  "web": {
-  "v": 84,
+  "v": 85,
   "min": 16,
-  "file": "telas-84.zip",
-  "sha": "8fec75d338a5fde51cbab1a448bc76fd9e36eee1105340b7050fda8b83e61f15",
-  "notes": "Melhores momentos do jogo guardado, celular como mouse no ar para a TV e correção nas folhas de imagem e som."
+  "file": "telas-85.zip",
+  "sha": "ae84a74d7c14ed9e036b559e8d89276f012d934756eb1f3eb5399e23c8db4d66",
+  "notes": "Gravados mostra a passagem para MP4 e ganhou o botão Salvar na galeria."
  },
  "apk": {
-  "code": 37,
-  "name": "7.8",
-  "file": "sintonia-37.apk",
-  "sha": "2f4f29ddb29dd3815cedf6188381de14095a6e78187693fc8521920b218e4920",
-  "notes": "Leitura do placar na imagem, brilho das luzes, tela no ritmo do vídeo e som preso à tela com fone compatível."
+  "code": 38,
+  "name": "7.9",
+  "file": "sintonia-38.apk",
+  "sha": "14ffcc5e8a0cdc880b50b67be3ce3a525b1939659596f79f363e7572305dd5fa",
+  "notes": "Todas as gravações agora ficam em MP4, com a qualidade original, inclusive as antigas."
  }
 }
