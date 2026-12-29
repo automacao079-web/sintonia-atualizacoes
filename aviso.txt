@@ -1,17 +1,17 @@
-UcR2c6D9zFjqs6w1L+EdrOQO6WYJ7EHjY5+daXwvwZI4GGh2XWhzSYgS/v2YqZiAj6vHLLuEun7VRpr6+HGawauFwIyg6ziGTnoMlCju9LTtXs0XWY2DpjJvd/3cOxGDqxhkNqirDILESWWNunV8Q5xAZ3KJcQeqjjc4dAi8vjdjGkQiP1dU+mXjBqJhQUmqfTRZ9XNS1eaRIIJ1Ys4UR4kQ+XgUQI4dW/KTBI+Z1GotwvUwXAsyPbR+HjoEnpBhA37rCWSF3g16+rtoJSfe8Psj5Je6c5CRv65qd1swWn71/9KimTCPI7eJhOV859wzZ//YHlZNwE56u0lRCWrkdw==
+RU2ScRSY/aknSAXV+RUcxbYE1cN9xPBD1NehslAktvlqS1Xd4W9siuzrJEadsFvSqsDF/7ehhiudrtC0ERqsmB9Mp5lbCvQhrPa0yyrnDMbGewHNI8RmrmUald50nEyU52rAhsRYRMHy74thYSaWFmkNgQ8uBKQEcVZxEY5RjTarvafzQlziZwUatIotoedmI/4Ho9suZiErOOdrqq/+8Iz+U7NYvgAvcyk+sk7zMq7jY2l90E8segAfzIMF3i+kYOsHHV2GLDdl3NpTnyK1tBtFPe4HgCRB50XawtXNC3Wg8Lk5C58oa0ku+xgXHO91LeS9hic24dN7f1ISHqK2mA==
 {
  "web": {
-  "v": 90,
+  "v": 91,
   "min": 16,
-  "file": "telas-90.zip",
-  "sha": "eb41ed72ab593edba3a5e062c74e18f285b555c3fa3fef3c63234dd56b6d8a6c",
-  "notes": "Editor de cortes em pé com legenda, conserto dos canais e autoteste"
+  "file": "telas-91.zip",
+  "sha": "879537a5128b63928e50eca2d421c2525d25463154782a44198118c22b426278",
+  "notes": "Todo corte sai em 9:16"
  },
  "apk": {
-  "code": 43,
-  "name": "12.0",
-  "file": "sintonia-43.apk",
-  "sha": "172789558ba75d4053f64bd26e0601c40bdc82eba10b4cac197bec2ac29f76c4",
-  "notes": "Versão 12.0: editor de cortes para Reels e Status com legenda, tradução da legenda, o que eu perdi, volume igual entre canais, cores para daltonismo, autoteste e conserto dos canais"
+  "code": 44,
+  "name": "12.1",
+  "file": "sintonia-44.apk",
+  "sha": "7fe7832784744b674fee25b0fc4aa90abd22bf3613869164974d89554b5c088d",
+  "notes": "Versão 12.1: todo corte já sai em MP4 9:16, em tela cheia e com mais qualidade"
  }
 }
