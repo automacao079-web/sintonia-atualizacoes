@@ -1,17 +1,17 @@
-nnRZRM25sjRn825J9cbPcXOKTISZTMk9naWLw2ru9W+q6YyZvNe+VNHLmL64AjsNXD/s8u7kgyGVUl1WSeTotCMbKd1Au1kwR9+dM5tWNBTdbubMXc93AFfM3ACTU77JRmlZjexY5CtYNTqdV40gCg4hARgR6/mvWMyGKRsyaPiGFWISOCDaXkuDFqQKPzpIvysQMnQAu+y2gejsiXN4M1/5xZe3pO7+YPkHigwB+YRRUPE0JAgaskx3YTeMfYKEXPJnOA8XMSg47F/0cUN08aQxWnLHEQB3KUqMmpa8tNa1sFVVtWVF7J1IlAjC6rNhV+CWNHS5z8NWG/PVwyc37Q==
+LiR9EU9RUHMf65FxWPx9NlDM6Wz2kduKiVX57+suBnByAh3oTcMftp2dNn6j0WbGAekfrm9x2tG8tPKtpG0+SKdTTSmcPlsANOvH7mRfMISnPvJwP7cFgXG2R85PGdVKbCHP2nk8sYXP3xCXgYgMvJ5+VMPyF/vhFrF4kpmNkKtsk9nVfDrNEoxBu6ypxQ3GIh042GT6WrTbuXbMYb4Y6eZus44yIXhz4M45z07IhfDBAcZBJzH8ugbB63JDFc3CqfgRFXR3Kb6dnqeW/hA19aSI4sJNoqnyJYp0oJaW/F3v9mai5xAPfX1p7JDe2CDkebk0+9Yi+xA6wjLeL3HFcA==
 {
  "web": {
-  "v": 83,
+  "v": 84,
   "min": 16,
-  "file": "telas-83.zip",
-  "sha": "7d46978c787b09f733ef6341fd8583fc8cbb9ab441ee9845ed65d1a948ceb374",
-  "notes": "Busca pelo assunto: descreva a história do filme. Troca de aparelho confirma que o vídeo começou na TV e volta para cá se falhar."
+  "file": "telas-84.zip",
+  "sha": "8fec75d338a5fde51cbab1a448bc76fd9e36eee1105340b7050fda8b83e61f15",
+  "notes": "Melhores momentos do jogo guardado, celular como mouse no ar para a TV e correção nas folhas de imagem e som."
  },
  "apk": {
-  "code": 36,
-  "name": "7.7",
-  "file": "sintonia-36.apk",
-  "sha": "79e84fa2203277db417cdb39b06b3be61fd5d6e9ee17c4f35c322afa71a62260",
-  "notes": "Conversa por voz no grupo, com o filme abaixando quando alguém fala, e super-resolução para canais SD e HD em aparelhos topo de linha."
+  "code": 37,
+  "name": "7.8",
+  "file": "sintonia-37.apk",
+  "sha": "2f4f29ddb29dd3815cedf6188381de14095a6e78187693fc8521920b218e4920",
+  "notes": "Leitura do placar na imagem, brilho das luzes, tela no ritmo do vídeo e som preso à tela com fone compatível."
  }
 }
