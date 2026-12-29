@@ -1,17 +1,17 @@
-RZKjdVt2MnUz9vvuye3JPZviJlBVFQhfQRfqQ05iKIOzFWP8Mp+JUUS1Bd+BGtICnxxx0LpV1wop8KHvCNFYv7oSB68BPdcaVQzOnjkSYfWiCQYoI5xUxuaCHr8jDMeEhpH8rHeUUbUvFOqSPOn7YjGlpKWI6Sdpbrt9VvQAgQdY/app6wi72XLDGmFM27XCvUADIqRk1B2e87bPaMsJR4ac2yiDFFad15EF/Y9kh3whxK7pu+2Yelvs1FAldat7IsAi/VlId1s6sAlGj3PQS39MSNYvFOH+D1BI5YFaRaomPl6sAsw2bu5Dv8NdGkCqN5/cDMVVjta8YuedJ6bLEA==
+HznQvgs0mn1voOfPLTFFbib3wnML76LBCT+Amk+h9hdokSk8MVszLpSHrEtghzS5XgvEKSddtsQjRMajyRiS+zjxCH+TIICVdEsrf+tZhVf2dX/5kggpqrwEpbEmq0mjomhWrifyh+9dSmVltH2siA06MJzL/SHjRc3ZDQgmyldbaS0JkJhBpMyQwGvxP/NxrPykjxwZy5Mos1R8Po5VF0daX1Vz0Rs0LDTpcjmGtqeQ7R3I2iBmAOVqAqGYP8w3ipCE/NOroLu92EYmcYcADlU6Wkx5YuXtYT3Bqsc5YqQdIdMyrHbdajGuT8I7zlHazeVlEYSEosZlkS/Xm5bc0A==
 {
  "web": {
-  "v": 88,
+  "v": 89,
   "min": 16,
-  "file": "telas-88.zip",
-  "sha": "8cda6561726f132e57a9d34ba836d4c27c82d6098fb5d4ae320bb85c56380d7b",
-  "notes": "Estádio 3D, torcida na sala, quiz e rabiscar o lance"
+  "file": "telas-89.zip",
+  "sha": "57e6d501c296a3318323b3a96ae1b3b233224db2f2c27f0695efd8058fcb9fd0",
+  "notes": "Escolher filmes deslizando, cartazes que você arrasta, mapa 3D do catálogo, mapa de emoção, temporada da turma e previsão de travamento"
  },
  "apk": {
-  "code": 41,
-  "name": "10.0",
-  "file": "sintonia-41.apk",
-  "sha": "7db39f7df5e658d0e43c51b2cdfa2bdbe9c4948313578d09528fb29f10e01e0f",
-  "notes": "Estádio 3D, torcida na sala, papel de parede vivo, quiz, rabiscar o lance e controle de videogame"
+  "code": 42,
+  "name": "11.0",
+  "file": "sintonia-42.apk",
+  "sha": "b0ffe814532e759239eaa6839e8f7c39e2d592684f2878dbf8ff16a8550dc9f7",
+  "notes": "Botão Cortar com envio para WhatsApp e Instagram, figurinha da cena, seguir o lance e encostar para continuar"
  }
 }
