@@ -1,17 +1,17 @@
-HznQvgs0mn1voOfPLTFFbib3wnML76LBCT+Amk+h9hdokSk8MVszLpSHrEtghzS5XgvEKSddtsQjRMajyRiS+zjxCH+TIICVdEsrf+tZhVf2dX/5kggpqrwEpbEmq0mjomhWrifyh+9dSmVltH2siA06MJzL/SHjRc3ZDQgmyldbaS0JkJhBpMyQwGvxP/NxrPykjxwZy5Mos1R8Po5VF0daX1Vz0Rs0LDTpcjmGtqeQ7R3I2iBmAOVqAqGYP8w3ipCE/NOroLu92EYmcYcADlU6Wkx5YuXtYT3Bqsc5YqQdIdMyrHbdajGuT8I7zlHazeVlEYSEosZlkS/Xm5bc0A==
+UcR2c6D9zFjqs6w1L+EdrOQO6WYJ7EHjY5+daXwvwZI4GGh2XWhzSYgS/v2YqZiAj6vHLLuEun7VRpr6+HGawauFwIyg6ziGTnoMlCju9LTtXs0XWY2DpjJvd/3cOxGDqxhkNqirDILESWWNunV8Q5xAZ3KJcQeqjjc4dAi8vjdjGkQiP1dU+mXjBqJhQUmqfTRZ9XNS1eaRIIJ1Ys4UR4kQ+XgUQI4dW/KTBI+Z1GotwvUwXAsyPbR+HjoEnpBhA37rCWSF3g16+rtoJSfe8Psj5Je6c5CRv65qd1swWn71/9KimTCPI7eJhOV859wzZ//YHlZNwE56u0lRCWrkdw==
 {
  "web": {
-  "v": 89,
+  "v": 90,
   "min": 16,
-  "file": "telas-89.zip",
-  "sha": "57e6d501c296a3318323b3a96ae1b3b233224db2f2c27f0695efd8058fcb9fd0",
-  "notes": "Escolher filmes deslizando, cartazes que você arrasta, mapa 3D do catálogo, mapa de emoção, temporada da turma e previsão de travamento"
+  "file": "telas-90.zip",
+  "sha": "eb41ed72ab593edba3a5e062c74e18f285b555c3fa3fef3c63234dd56b6d8a6c",
+  "notes": "Editor de cortes em pé com legenda, conserto dos canais e autoteste"
  },
  "apk": {
-  "code": 42,
-  "name": "11.0",
-  "file": "sintonia-42.apk",
-  "sha": "b0ffe814532e759239eaa6839e8f7c39e2d592684f2878dbf8ff16a8550dc9f7",
-  "notes": "Botão Cortar com envio para WhatsApp e Instagram, figurinha da cena, seguir o lance e encostar para continuar"
+  "code": 43,
+  "name": "12.0",
+  "file": "sintonia-43.apk",
+  "sha": "172789558ba75d4053f64bd26e0601c40bdc82eba10b4cac197bec2ac29f76c4",
+  "notes": "Versão 12.0: editor de cortes para Reels e Status com legenda, tradução da legenda, o que eu perdi, volume igual entre canais, cores para daltonismo, autoteste e conserto dos canais"
  }
 }
