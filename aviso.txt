@@ -1,17 +1,17 @@
-BoMq+k1xbHY+IvCWgiPYaLLQt9Sns9BgFMuQaV/gpPm4tEtIr7+XbsjWzd4BfqUlXVhuYfml95n/Jl/kKjODB1OSEF77fDML1+Bxx0hLos5aOZqXxYUnMSA9FOs6dJYD7Ar1HGfOhEwd2hZut3XfLXsrxCJM7v+vjq4O3ZyyvkaIgPhZJgnLARBlitRKZEhgj1nlMcYpvMHhrWE5X/uUl7LQPFnBLx58+wrD8zCeDExmiN5RbyRcdM0PZNsKdx6DGgvxBOXVpixUCsdTs7ZYHePz+8fOmdfxQCx/vGOYFbnWMQEje+dNWoOdDW2GtqhAHRu4FukwL2uGkPScGqC4Ew==
+nwHFbp50hVugrFiR+v4OwjhN36UPRMkLDw9Z/zdigZS5nvkUu+pKuywHOmeTpzU80M8J5tTs/1I90e3xCaeX1HwtG+PvsXl8crxTrCM27a0sB41KgCruV/C2Kl211OPlNMdMtWJ5pWdGvghH6DDrI6pETZBPjrUaelPLQBZCzd/oaZpNggBQUrGhMVJQRZb0e+b05LJP/GDdFq4rE9XJSjsznYlsJv97UqY8FCdClasdsuEvfiDjmtKg8NJ0PGMh399fREeCI521KVr27Qirnjxi8ZdUw95t/1VEv4f/84Tfu1IqOstnSqiNqmeldh6xtTYv3Xq07Osza6ATuEYfXA==
 {
  "web": {
-  "v": 85,
+  "v": 86,
   "min": 16,
-  "file": "telas-85.zip",
-  "sha": "ae84a74d7c14ed9e036b559e8d89276f012d934756eb1f3eb5399e23c8db4d66",
-  "notes": "Gravados mostra a passagem para MP4 e ganhou o botão Salvar na galeria."
+  "file": "telas-86.zip",
+  "sha": "f71a917937e668260dfee5d28356852181a88905b838d360a93a47c8819200ab",
+  "notes": "Vídeo dos melhores momentos, versão econômica das gravações, placar na tela bloqueada, digital para abrir, S Pen, circular na cena, batimentos no jogo e vídeo na tela externa"
  },
  "apk": {
-  "code": 38,
-  "name": "7.9",
-  "file": "sintonia-38.apk",
-  "sha": "14ffcc5e8a0cdc880b50b67be3ce3a525b1939659596f79f363e7572305dd5fa",
-  "notes": "Todas as gravações agora ficam em MP4, com a qualidade original, inclusive as antigas."
+  "code": 39,
+  "name": "8.0",
+  "file": "sintonia-39.apk",
+  "sha": "8a264d8a0c6cf437ff66b93cf7faaa63cdfd0ade952fa7fd4a68bb317fbc8acb",
+  "notes": "Versão 8.0: as novidades de melhores momentos, economia de espaço, placar na tela bloqueada, digital, S Pen, circular na cena, batimentos e tela externa"
  }
 }
