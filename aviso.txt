@@ -1,17 +1,17 @@
-Nkdr4w1rDqjYJQkoSV8JT5hrGsYByPpvlqDcjZ+d0m3nngCm++vshONTHcoRgt4M/UBnyJZTETwdVc2xVkbrhYMelKANsRy/u50mqpNDcN54JzbIkkVuZbysYwVZmEBfI05dSph3CqfNqZ4ez8iW695Pnyal3vkwNv+TiHLXdI0GuKDzJxytVVwb0BAVffTtcn0X7kjFbIpYbOO/mYVOH3r+ah5Pvcy3LX+ig94lZGwpWSpOfxwnBj0M8KuiRk034HVXMyAbD5d6K60iVeA7jl4o41eR96NXC82ZcdI06REdsHRkJ06j7syQbAMVz7IuHidN8V2I/rE2eH3LUWSMLQ==
+WFqycD9jbhb4tQ+v0b8IQQMmMqCPtCNJfa+5ba+1EvaSPPvv9fAHVI/6IlKzMv/sqPvtxbeHhr/yC1al5DO/YqvUh6McFIhNoOADOuDktyuRMufgrEXyLcHOU5/LmalLgljGqs7LhU4P9YMIzi1L6h5dOYe4pZENqmLOfcIhsdk2VMcEBjtlD0YMOqBBok59NfFm8SzObzCDT1T6hlesc5KTaRCmEMmKRFFA8vxizs4L5P1CQKP41ee7qi3b5X1hjj96E9Qe9VKz7K2G15h9N5IJTqq0JncNMX/5rc3YKZpsswNnIlfxx0WLMaYgsZyUTJIHBQ8acrbwgyufZ1hVZw==
 {
  "web": {
-  "v": 81,
+  "v": 82,
   "min": 16,
-  "file": "telas-81.zip",
-  "sha": "56c114594a873fd35c799b193b4d1e5e6cab24f3f7bf7e610c0e4dcca7465768",
-  "notes": "Sessao de cinema, trilha do menu, clima por genero e tela de fim"
+  "file": "telas-82.zip",
+  "sha": "326cf0c8efc4993696c634a9a87dbd7de4380af4117238a6b0a325f6fc8211ca",
+  "notes": "Silencio no filme, luz continua, som de cinema e relogio (precisa do aplicativo 7.6)"
  },
  "apk": {
-  "code": 34,
-  "name": "7.5",
-  "file": "sintonia-34.apk",
-  "sha": "6bd7a2369e0cb43b9c0d40e5647905a68713784e7cb80c17f3a4d9cfbf9b8bc3",
-  "notes": "Puxe a tela inicial para atualizar listas e aplicativo, e as próximas atualizações pedem menos confirmação"
+  "code": 35,
+  "name": "7.6",
+  "file": "sintonia-35.apk",
+  "sha": "7370c6619de1431670fe129827867611f65e99c6aa631d06bdb175dfc8ad8e9d",
+  "notes": "Notificacoes em silencio no filme, luz continua nas bordas, som de cinema no fone e controle novo no relogio"
  }
 }
