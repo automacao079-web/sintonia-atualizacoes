@@ -1,17 +1,17 @@
-WFqycD9jbhb4tQ+v0b8IQQMmMqCPtCNJfa+5ba+1EvaSPPvv9fAHVI/6IlKzMv/sqPvtxbeHhr/yC1al5DO/YqvUh6McFIhNoOADOuDktyuRMufgrEXyLcHOU5/LmalLgljGqs7LhU4P9YMIzi1L6h5dOYe4pZENqmLOfcIhsdk2VMcEBjtlD0YMOqBBok59NfFm8SzObzCDT1T6hlesc5KTaRCmEMmKRFFA8vxizs4L5P1CQKP41ee7qi3b5X1hjj96E9Qe9VKz7K2G15h9N5IJTqq0JncNMX/5rc3YKZpsswNnIlfxx0WLMaYgsZyUTJIHBQ8acrbwgyufZ1hVZw==
+nnRZRM25sjRn825J9cbPcXOKTISZTMk9naWLw2ru9W+q6YyZvNe+VNHLmL64AjsNXD/s8u7kgyGVUl1WSeTotCMbKd1Au1kwR9+dM5tWNBTdbubMXc93AFfM3ACTU77JRmlZjexY5CtYNTqdV40gCg4hARgR6/mvWMyGKRsyaPiGFWISOCDaXkuDFqQKPzpIvysQMnQAu+y2gejsiXN4M1/5xZe3pO7+YPkHigwB+YRRUPE0JAgaskx3YTeMfYKEXPJnOA8XMSg47F/0cUN08aQxWnLHEQB3KUqMmpa8tNa1sFVVtWVF7J1IlAjC6rNhV+CWNHS5z8NWG/PVwyc37Q==
 {
  "web": {
-  "v": 82,
+  "v": 83,
   "min": 16,
-  "file": "telas-82.zip",
-  "sha": "326cf0c8efc4993696c634a9a87dbd7de4380af4117238a6b0a325f6fc8211ca",
-  "notes": "Silencio no filme, luz continua, som de cinema e relogio (precisa do aplicativo 7.6)"
+  "file": "telas-83.zip",
+  "sha": "7d46978c787b09f733ef6341fd8583fc8cbb9ab441ee9845ed65d1a948ceb374",
+  "notes": "Busca pelo assunto: descreva a história do filme. Troca de aparelho confirma que o vídeo começou na TV e volta para cá se falhar."
  },
  "apk": {
-  "code": 35,
-  "name": "7.6",
-  "file": "sintonia-35.apk",
-  "sha": "7370c6619de1431670fe129827867611f65e99c6aa631d06bdb175dfc8ad8e9d",
-  "notes": "Notificacoes em silencio no filme, luz continua nas bordas, som de cinema no fone e controle novo no relogio"
+  "code": 36,
+  "name": "7.7",
+  "file": "sintonia-36.apk",
+  "sha": "79e84fa2203277db417cdb39b06b3be61fd5d6e9ee17c4f35c322afa71a62260",
+  "notes": "Conversa por voz no grupo, com o filme abaixando quando alguém fala, e super-resolução para canais SD e HD em aparelhos topo de linha."
  }
 }
