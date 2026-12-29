@@ -1,17 +1,17 @@
-nwHFbp50hVugrFiR+v4OwjhN36UPRMkLDw9Z/zdigZS5nvkUu+pKuywHOmeTpzU80M8J5tTs/1I90e3xCaeX1HwtG+PvsXl8crxTrCM27a0sB41KgCruV/C2Kl211OPlNMdMtWJ5pWdGvghH6DDrI6pETZBPjrUaelPLQBZCzd/oaZpNggBQUrGhMVJQRZb0e+b05LJP/GDdFq4rE9XJSjsznYlsJv97UqY8FCdClasdsuEvfiDjmtKg8NJ0PGMh399fREeCI521KVr27Qirnjxi8ZdUw95t/1VEv4f/84Tfu1IqOstnSqiNqmeldh6xtTYv3Xq07Osza6ATuEYfXA==
+RasItE2c3b8z5k5zzddEWHpcAAHorFH6HFFC6PlDWEj4TbSk8noee3JrL9ocDiv47Kvt4x1Z/nGxgP/GeGxvx0J+6ffoJ7bSgEXuX2hpxoYVLCIolh0Cw9YpIIS8d3Mk0rCfJhCOlV14aM5Ul2cN+1QbgcZs7CMrRn3yFuOtfffuLuvM8IEN6bOGC7ByzRhkipTBfpEzRmesjhz+KgM5JnAv11/p/9PtrYGCkkAzBs9nJnAb/EUr5x6U101Tin3ZzqgcgFw0tYxzBR2yAI9JgE8Li+EERs9aOg7//v1O7jp2j/oNqjUBtrA2HWPGgJTBeVvsyqIJ/hdorOxmYPzK5w==
 {
  "web": {
-  "v": 86,
+  "v": 87,
   "min": 16,
-  "file": "telas-86.zip",
-  "sha": "f71a917937e668260dfee5d28356852181a88905b838d360a93a47c8819200ab",
-  "notes": "Vídeo dos melhores momentos, versão econômica das gravações, placar na tela bloqueada, digital para abrir, S Pen, circular na cena, batimentos no jogo e vídeo na tela externa"
+  "file": "telas-87.zip",
+  "sha": "c2d0538fd8c47b0c8979fb2b40c26ce1289dfe208261f0106877b2bd5d18139b",
+  "notes": "Letras e contraste melhores, balão do Pipo corrigido, relatório de falhas"
  },
  "apk": {
-  "code": 39,
-  "name": "8.0",
-  "file": "sintonia-39.apk",
-  "sha": "8a264d8a0c6cf437ff66b93cf7faaa63cdfd0ade952fa7fd4a68bb317fbc8acb",
-  "notes": "Versão 8.0: as novidades de melhores momentos, economia de espaço, placar na tela bloqueada, digital, S Pen, circular na cena, batimentos e tela externa"
+  "code": 40,
+  "name": "9.0",
+  "file": "sintonia-40.apk",
+  "sha": "5fcc8d33fdc53550c89cc2716c64ba393e6a792201bb7e00bf6c91fbfe494175",
+  "notes": "Pular intervalos e capítulos nas gravações, busca por fala, assistir junto sem internet, som no carro, relatório de falhas e leitor de tela"
  }
 }
