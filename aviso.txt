@@ -1,11 +1,11 @@
-FChiPWgtpFJnQgw6+bJ+xelVqF6xpq1dnA9ZBkrhv1c1tN8uoPLPAnlgDlCEOhTrXMf3kmBXYQc8/Qc8paDt4MlfLCly7hFkbAg/DfxiqHB3N8GtOxGYF/1UUFz+qx238blpsJBCh74/vtdjc4lG9qnw9AD/TEQd09TCNBM+yhgip1IQKW6nZ41yDZXHVoDQ9yT5VkNsoO5ve46QFZVWCCPV0qywP7lOJzsJKNa87g8gv0rli3FeFrv1GJB25dCNd8P7jfdEC3W9tgQsnHEf7hZjv/XhZ98MFhtW4Acwxj3MFnr6yQ+7vGL2NZLiOi5mPPzWxsBq0FyrU7CwXuhnWg==
+Nkdr4w1rDqjYJQkoSV8JT5hrGsYByPpvlqDcjZ+d0m3nngCm++vshONTHcoRgt4M/UBnyJZTETwdVc2xVkbrhYMelKANsRy/u50mqpNDcN54JzbIkkVuZbysYwVZmEBfI05dSph3CqfNqZ4ez8iW695Pnyal3vkwNv+TiHLXdI0GuKDzJxytVVwb0BAVffTtcn0X7kjFbIpYbOO/mYVOH3r+ah5Pvcy3LX+ig94lZGwpWSpOfxwnBj0M8KuiRk034HVXMyAbD5d6K60iVeA7jl4o41eR96NXC82ZcdI06REdsHRkJ06j7syQbAMVz7IuHidN8V2I/rE2eH3LUWSMLQ==
 {
  "web": {
-  "v": 80,
+  "v": 81,
   "min": 16,
-  "file": "telas-80.zip",
-  "sha": "3662743dd96c1d8978b9d7f12c4068fa1f8dfcab465071b64206b365553414de",
-  "notes": "Imersao: fundo com a cor da capa, entrada no escuro e retomada suave"
+  "file": "telas-81.zip",
+  "sha": "56c114594a873fd35c799b193b4d1e5e6cab24f3f7bf7e610c0e4dcca7465768",
+  "notes": "Sessao de cinema, trilha do menu, clima por genero e tela de fim"
  },
  "apk": {
   "code": 34,
