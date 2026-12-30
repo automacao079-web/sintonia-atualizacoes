@@ -1,17 +1,17 @@
-RU2ScRSY/aknSAXV+RUcxbYE1cN9xPBD1NehslAktvlqS1Xd4W9siuzrJEadsFvSqsDF/7ehhiudrtC0ERqsmB9Mp5lbCvQhrPa0yyrnDMbGewHNI8RmrmUald50nEyU52rAhsRYRMHy74thYSaWFmkNgQ8uBKQEcVZxEY5RjTarvafzQlziZwUatIotoedmI/4Ho9suZiErOOdrqq/+8Iz+U7NYvgAvcyk+sk7zMq7jY2l90E8segAfzIMF3i+kYOsHHV2GLDdl3NpTnyK1tBtFPe4HgCRB50XawtXNC3Wg8Lk5C58oa0ku+xgXHO91LeS9hic24dN7f1ISHqK2mA==
+v/lHld4wGPFj1fmKTBmha/9KWYfhigw+FSHjKQCCKc8gOsNedK+S08U+I1Neu6CXbGtpZevXUb5eA5itEj34LdjbX5bcAjNB7mOKpuxJHxZ56OvioLzssaVlnj1X4iHyQbChLRtYVrnVZXdu3U7yVIs1OxSrzzK26QFXqzOtY6x7oguvOpVhz/ARm35V+gvhpRnPFcY3yHe1eRDcH0Um1ITQAqxZSHi7ELI7cvz9bD/4KFt4mzED6PZsFFV3oMYNY7N1dnoVnNKtnvVdKa9gHX7W7RiEZxhlLYVmHDSvazqsbZUBomGeQwbPXhIA0DfrwX21jswNxAHcp3iOEzpPHw==
 {
  "web": {
-  "v": 91,
+  "v": 92,
   "min": 16,
-  "file": "telas-91.zip",
-  "sha": "879537a5128b63928e50eca2d421c2525d25463154782a44198118c22b426278",
-  "notes": "Todo corte sai em 9:16"
+  "file": "telas-92.zip",
+  "sha": "5b96818569ee553b7177ed27e32b63bc5da5f079c12f5e56e0448857105d8682",
+  "notes": "Corte 9:16 com a imagem inteira, sem cortar textos"
  },
  "apk": {
-  "code": 44,
-  "name": "12.1",
-  "file": "sintonia-44.apk",
-  "sha": "7fe7832784744b674fee25b0fc4aa90abd22bf3613869164974d89554b5c088d",
-  "notes": "Versão 12.1: todo corte já sai em MP4 9:16, em tela cheia e com mais qualidade"
+  "code": 45,
+  "name": "12.2",
+  "file": "sintonia-45.apk",
+  "sha": "ad073c35e86c66108fe7549c2409124b0f6e75c496dcf12ef8a99571b58620f7",
+  "notes": "Versão 12.2: cortes em 9:16 com a imagem inteira, nada fica de fora, e fundo preenchido com o próprio vídeo"
  }
 }
