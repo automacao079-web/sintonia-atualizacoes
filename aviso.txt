@@ -1,17 +1,17 @@
-v/lHld4wGPFj1fmKTBmha/9KWYfhigw+FSHjKQCCKc8gOsNedK+S08U+I1Neu6CXbGtpZevXUb5eA5itEj34LdjbX5bcAjNB7mOKpuxJHxZ56OvioLzssaVlnj1X4iHyQbChLRtYVrnVZXdu3U7yVIs1OxSrzzK26QFXqzOtY6x7oguvOpVhz/ARm35V+gvhpRnPFcY3yHe1eRDcH0Um1ITQAqxZSHi7ELI7cvz9bD/4KFt4mzED6PZsFFV3oMYNY7N1dnoVnNKtnvVdKa9gHX7W7RiEZxhlLYVmHDSvazqsbZUBomGeQwbPXhIA0DfrwX21jswNxAHcp3iOEzpPHw==
+eCaHfKeqjoE5yB0fmz61rTbCeC1rmfNoaIJUlS86cYdtrUNRcYS5shgoJqWtjqoq6zdydBdki9O8l9oebg1ylQ2oRJrdMc4A+1vgB5zb4sNtn0wenje4zhzlILm+vlP3sY5ByrXWP/qDUxVcOUpospiCNcocN5ieuqK1fwuVEbjrCYgVXKW5D3UInhrGSIyn8T0Pj0iizWLecXFJxFmG+X/rXUY9xiagTli1+QI2CTlHw/mEcx18ZfjkVp+5cT1FDz3LWRLONm6+AYh+o8ZencURcCVxg9WTW+PaIa4oJ4Di8jOaWwFfxihV35wh7mvjvezFjF7B02V2ykNQ41yDBQ==
 {
  "web": {
-  "v": 92,
+  "v": 93,
   "min": 16,
-  "file": "telas-92.zip",
-  "sha": "5b96818569ee553b7177ed27e32b63bc5da5f079c12f5e56e0448857105d8682",
-  "notes": "Corte 9:16 com a imagem inteira, sem cortar textos"
+  "file": "telas-93.zip",
+  "sha": "a74289b06f4dbf720aa7b0f42f5333cd799313c1ac8ae0959ef2960bc3ddef69",
+  "notes": "Cortes com legenda automática"
  },
  "apk": {
-  "code": 45,
-  "name": "12.2",
-  "file": "sintonia-45.apk",
-  "sha": "ad073c35e86c66108fe7549c2409124b0f6e75c496dcf12ef8a99571b58620f7",
-  "notes": "Versão 12.2: cortes em 9:16 com a imagem inteira, nada fica de fora, e fundo preenchido com o próprio vídeo"
+  "code": 46,
+  "name": "12.3",
+  "file": "sintonia-46.apk",
+  "sha": "14b6e661dc33c425ba5d6ada226791ea57eafad235d09b219e33a158da6117f9",
+  "notes": "Versão 12.3: cortes em MP4 9:16 que já saem legendados, com a legenda escrita pelo próprio celular"
  }
 }
