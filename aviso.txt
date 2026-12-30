@@ -1,17 +1,17 @@
-mcfKI0Fr6QPMNLmnGAlpnmdyz0ulZA9+Hv4anWTr3ZwNkPOQoEcRHYrd0iIXjvnW65HsC+492+BTro425pK46zKr8l7pJz702jzjwG0Mo9pRmM41i9MwrKyiBVWWEM38VduKDi0dPCwkWtfF5KaRqWbApuoik8SssbfFF55zaXT8aiTh97p9CSl4UpUFDwPtnObXzCynybigRCbmIIEf67sdmWWjT8C8LwDTg3mNICENm3caWEmBnmmXz28lm3xWamZsL89caUrXqxnp+t9MrZGYl2TfjUyXFivLKR2sgi+qb7mYT7cwoQtL57Ec12tJrqjXnmDB+qD8KPR70TpIfw==
+rKLZV5LjdgELLrsJdcNSn8qmycsLAxDGxku0RDl9eWSHZ7FV40EkG1HZsLauXyyhna4qay2uT7w/rAS0U+Yvgt490UY+YuedwJnFkpMwQGo5O9FHeWG3UQlfqNpskeD17YCG4XDE4VAlTAliMy85KEvzpyzCSn3IcGZjMCJ9Gj+eA/yIWIybgLZletPd9xHT7uR69i4yUJDuDhM7xOw53SXuITeFeeLOdpYNjwzgPozXMVkofpEFiF4NAGZXI9S6+VqDrohPU6BbTvhDP2bbc3sbMZtxD1f2bNqd/eUore3pvPnXtQtzTurQwczCVmm+md9SELbWZajJhtobjBTP3g==
 {
  "web": {
-  "v": 99,
+  "v": 100,
   "min": 16,
-  "file": "telas-99.zip",
-  "sha": "cc53054d9d66f72c2fb2aa8580917d2fd47ec3b72580b33debe538852ad83768",
-  "notes": "Menu organizado em abas, ajustes por assunto e explicação em cada função. O Pipo agora ensina a usar o app, aparece com dicas e pode dormir quando você quiser."
+  "file": "telas-100.zip",
+  "sha": "6b91d293c7545c03bf7e9adb041aeccec1d6b8f2dac327e7f9a280615190199f",
+  "notes": "Telão na parede com controle desenhado nele, arrastar para mover e redimensionar, botão Fixar, e cinema cheio de Pipos que reagem ao filme"
  },
  "apk": {
-  "code": 51,
-  "name": "15.0",
-  "file": "sintonia-51.apk",
-  "sha": "54ce6cfd43c60e7919b343f09a565e57ed9fe55b40f614bea135edd99f9d4df8",
-  "notes": "Versão 15: cinema virtual em 3D, telão na sua parede, mesa tática, jogos de corpo, orquestra de celulares e vibração no ritmo"
+  "code": 52,
+  "name": "16.0",
+  "file": "sintonia-52.apk",
+  "sha": "debe91cdcedad9920a7ed56d5c28b4ddb5a0c840899b8e2d8e0876140802e5b8",
+  "notes": "Controle de mídia no próprio telão (toque, mira ou mão), arrastar e fixar a tela na parede, giro com o celular deitado e plateia de Pipos no cinema"
  }
 }
