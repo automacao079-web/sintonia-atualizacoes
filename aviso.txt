@@ -1,11 +1,11 @@
-GWyqVB0zwWg34gsQHWCJ95dW+0dcfwJpi414WVCiGHbKwzeDA3o9yxlpHO7+qRZjDn/VcauEMu+vbb7QpPPU8xmMjbaajavEqh+k9i/kLjZESqfTCSGz7E0gOTWsb3gt0KAZVb+Wn8EMheya7BbtgAfGsXJddvpRH0uN8OToBwn9kLv+us9ewLyNqqLZ+6hnrW4x9hpovSXhunLRc2hoZajtMsNcl7pukJJR78OFyPSUdqQ2eUT/le+mNxcrUKLA+QnxOZ+MfLSyUJf5WaRwPWcyUuvQxL3RpEzPZ+WL45AiNvJkAYM7/1oaifQ+IiAjyLeGJqH0Yej9rKZsb7gi5Q==
+cMVQ6COuvfM/YmDwupNT5Xu9pBu89CD6XFsDhEFu767+27gYG04bRozkzy4t1G5t28+89O4ZQkEYkjYO9ecMomQ/VFq0Wxff6QYk/DtJjh5bVt3cbL/4VQcIJ1jLPr5AGlW1AIRADtdGZ8sjg4a1HqCQaFRRTnywQO6OBsvebVtMEBmMnJfF9aG+OHAg36UuDqep0nb+9NzFWJXN1+KyRrzuuN2rXt2xl4Ia1kMouaQFUoWnYy9sG6Yx10dmTD4Pp5I3i0TpyN2Z3sDG58cE9BWKqG8bNQVtgDhNsDDse1VbzsnbNQwSAHN48+yWK+3S6umj95n4MjK0pb8cqB1Qiw==
 {
  "web": {
-  "v": 102,
+  "v": 103,
   "min": 16,
-  "file": "telas-102.zip",
-  "sha": "176d58bd6778feb2b326ca818003c758a2b390b181c0528fdb72c5cc987b99e7",
-  "notes": "Atualização mais confiável: confere a versão do momento e tenta de novo sozinha"
+  "file": "telas-103.zip",
+  "sha": "4714fa6f282bc6586c1d6743cd4348787764502fc048e997d474c8c9656b046f",
+  "notes": "O dono da lista vê a versão do aplicativo de cada pessoa"
  },
  "apk": {
   "code": 54,
