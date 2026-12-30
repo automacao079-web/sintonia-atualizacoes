@@ -1,17 +1,17 @@
-rJ8ILZwnmdPj/9g+6yiCe7fB8QqHe39lkLf8kB/9VC5F5XC7eEmCt5sk4yrygJ59kWh7DgoKgkHN6UGUTzBhIrqhbA+OU3EwmKZD0p2v4TWntnNUB/vOietULzwaR04MH2l9f+RfHNu++uSgYgQBoFEAzQhneZuvHraN4JxAbVuEcrTXpox3ZO7D98QJ09B9GzQI/D+h/Mv0PcoQs9uVz32a5ndzqiUaXT15u2kmTFFQ4OXEOzl4JobotXI9I82NlvECWsZb14x+IL5zXsxzUCXvqZ+p9ZpiB5NHTqjWl/jtZm+/dtnH61nk14/1EP23vmJR/Z8WqJGq6DYHW1Xtcg==
+bsLK2b0c+9VHJNRwtMpNKiTv3wzPQ1fE+m4qkvojVGxgMRfOaymrYSsex+MLATXic+u2RsYWiJ3KTW+9IvsgnON7Vy+IWiyonV20iXGH1ctHpQdU2wrccDRxPz39VGfEO4p2fCKJovHqwt9Uf2ScYJrQU97fA7oOTmwoYAHpFjndxi+vsh5HSjIPsKsDOwRVvzrVc0VCDJjKxbGW6EZQdVMt+FRkhSs/ZcFYBNsSfjs8k4zTPC3c2sV8EK1XwJzgT1cHTGuXBFceSUa8SRgu5T3PGjWSn5+Eob5U7S2xHM5J7aF7HQoWG6QhGf/jqGTtsjgJEGf+T2AmjjCp12veJg==
 {
  "web": {
-  "v": 94,
+  "v": 95,
   "min": 16,
-  "file": "telas-94.zip",
-  "sha": "7943079ea45f03ee9764714e2232919063f4ba51865d80980d3da23e3824d792",
-  "notes": "Estúdio de vídeos, com legendas novas que não cansam. Precisa do aplicativo 13.0."
+  "file": "telas-95.zip",
+  "sha": "a9363057526595ee427d2e93ad4419e9661f20c789d05238d16dcf694e2bc332",
+  "notes": "Correção: o aplicativo não fecha mais sozinho depois de atualizar."
  },
  "apk": {
-  "code": 47,
-  "name": "13.0",
-  "file": "sintonia-47.apk",
-  "sha": "0b2e5a29bcf4b3442992373a2888f2677d6d1df140e6eda21685d9274ebb87ac",
-  "notes": "Novo Estúdio: legendas grandes de poucas palavras, corte inteligente, tirar silêncios, teleprompter, narrador, conversor, fotos sem fundo, kit de publicação e calendário de posts. Recorte de figurinhas corrigido."
+  "code": 48,
+  "name": "13.0.1",
+  "file": "sintonia-48.apk",
+  "sha": "f52846ffd29072d53039c33ab4663510688afe31203e09ca18cfca33007c21be",
+  "notes": "Correção: o aplicativo não fecha mais sozinho depois de atualizar, por causa do papel de parede vivo."
  }
 }
