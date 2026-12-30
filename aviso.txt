@@ -1,11 +1,11 @@
-YDVK62ilr6M+Qf3e3y9XsWEWMqsEovHp9wx3BRVtjI/U/Z99yr9aa+AymJVCY02gVRGmhs7wYq9i9rwJHVcjSIae0CZlosS37IYKTar//9zjRf6AoWRRQsT5A5SoJlXdU4OjKg9BY4SkvsbcnvQmIFWaOrjCIJuWRLpYy/7BeaPtkzTyj5M14GQiHpuNxrDuooHeBlEjCO+RGDAs2Ue80aCzAvH261FvWQ6FQJa4RHHPYNq683dnjaHn9xbwuEj95JDJ81/jHMAeCGWOXJ580CYmCeAiFWXZV6jbt0O+BEEqivPcS4DMDcLHWEHky+UQOcaPAj1H+s3fh2/J2UOCuw==
+mcfKI0Fr6QPMNLmnGAlpnmdyz0ulZA9+Hv4anWTr3ZwNkPOQoEcRHYrd0iIXjvnW65HsC+492+BTro425pK46zKr8l7pJz702jzjwG0Mo9pRmM41i9MwrKyiBVWWEM38VduKDi0dPCwkWtfF5KaRqWbApuoik8SssbfFF55zaXT8aiTh97p9CSl4UpUFDwPtnObXzCynybigRCbmIIEf67sdmWWjT8C8LwDTg3mNICENm3caWEmBnmmXz28lm3xWamZsL89caUrXqxnp+t9MrZGYl2TfjUyXFivLKR2sgi+qb7mYT7cwoQtL57Ec12tJrqjXnmDB+qD8KPR70TpIfw==
 {
  "web": {
-  "v": 98,
+  "v": 99,
   "min": 16,
-  "file": "telas-98.zip",
-  "sha": "4285bdc91c61b50ca7bfb7be2e705f8901e82f25511fee067cee6d19f75c7825",
-  "notes": "Nova página Imersão: jogos em sala, histórias do Pipo, céu, janela 3D, parede de telas e mais"
+  "file": "telas-99.zip",
+  "sha": "cc53054d9d66f72c2fb2aa8580917d2fd47ec3b72580b33debe538852ad83768",
+  "notes": "Menu organizado em abas, ajustes por assunto e explicação em cada função. O Pipo agora ensina a usar o app, aparece com dicas e pode dormir quando você quiser."
  },
  "apk": {
   "code": 51,
