@@ -1,17 +1,17 @@
-bsLK2b0c+9VHJNRwtMpNKiTv3wzPQ1fE+m4qkvojVGxgMRfOaymrYSsex+MLATXic+u2RsYWiJ3KTW+9IvsgnON7Vy+IWiyonV20iXGH1ctHpQdU2wrccDRxPz39VGfEO4p2fCKJovHqwt9Uf2ScYJrQU97fA7oOTmwoYAHpFjndxi+vsh5HSjIPsKsDOwRVvzrVc0VCDJjKxbGW6EZQdVMt+FRkhSs/ZcFYBNsSfjs8k4zTPC3c2sV8EK1XwJzgT1cHTGuXBFceSUa8SRgu5T3PGjWSn5+Eob5U7S2xHM5J7aF7HQoWG6QhGf/jqGTtsjgJEGf+T2AmjjCp12veJg==
+ud38CcLY+9b7ZsWh4knW/9caogzPK3XsD30FKan5t8xbtWTyn4m/62h66RRaimxBAwVfFkomwE+5mCJlc1DZDEmTdcszABFO2GnRc6CC+VGykG51nQAHqVKOlSMvzDh5656Sbi4vhLz59XYlozJ1u1BS4LELgdRvqOt1YorRQu8BNhCA53DuOy3oscWnLhayVG4OZy9m34IVzSPGLWfY5hhU5byYLBBplJpHB+wVcU0Tq0XbycXVNPmAgyULXicIzR5qyYk4SUFL224hFjH0ZvdidYHOX+h0OtjOBlw4BfW6XhL+sCwhqdAojtGwEwxgUj2CBiwi9ksmGoj0h9gppg==
 {
  "web": {
-  "v": 95,
+  "v": 96,
   "min": 16,
-  "file": "telas-95.zip",
-  "sha": "a9363057526595ee427d2e93ad4419e9661f20c789d05238d16dcf694e2bc332",
-  "notes": "Correção: o aplicativo não fecha mais sozinho depois de atualizar."
+  "file": "telas-96.zip",
+  "sha": "5eb8300e582ce06d3e8f851ba1106301a65dd1184699757abe2f0a35a5986388",
+  "notes": "Central de conteúdo: série em partes, resumo, resenha e dica de filme"
  },
  "apk": {
-  "code": 48,
-  "name": "13.0.1",
-  "file": "sintonia-48.apk",
-  "sha": "f52846ffd29072d53039c33ab4663510688afe31203e09ca18cfca33007c21be",
-  "notes": "Correção: o aplicativo não fecha mais sozinho depois de atualizar, por causa do papel de parede vivo."
+  "code": 49,
+  "name": "14.0",
+  "file": "sintonia-49.apk",
+  "sha": "e7f29d9a3ae0ff30dcc6a9e2e243b2f34c44f490ecae32d4d8711085148ae72e",
+  "notes": "14.0: Central de conteúdo. Seus vídeos viram série em partes ou resumo, e cada filme baixado ganha um rascunho de resenha"
  }
 }
