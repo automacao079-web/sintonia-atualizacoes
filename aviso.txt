@@ -1,17 +1,17 @@
-mNohs+eT0rEFlF+URoss9J48Wwj4spsz8ims2BjtmHz8sI8ZsdEOspuZQUx6G75IMo6htAJuo2biTQ/jEhEDjQ0xsDEYHqYB5saTRrUlqQoMbHZZfjmyJVKTK9NEQr2659TWD6N6A5m0rNlUQkXObaGkqxUsocQs0XA2ZX9If/VakW4a7gBK2cebrQvP1Z3/92uWI6QFNx49pZrSiyh7qF07ybH1hsDrVEmyKyyUMP4VRyKfOUhEbIVprzJEweI7MfuMpflFTI4fIRbPT7dS9KPYJuYawNXbANPIIx19KawIL5X+ynxBBckHKTHv9J7TLt+7u3gBy3XfcOE+yrtnWQ==
+GWyqVB0zwWg34gsQHWCJ95dW+0dcfwJpi414WVCiGHbKwzeDA3o9yxlpHO7+qRZjDn/VcauEMu+vbb7QpPPU8xmMjbaajavEqh+k9i/kLjZESqfTCSGz7E0gOTWsb3gt0KAZVb+Wn8EMheya7BbtgAfGsXJddvpRH0uN8OToBwn9kLv+us9ewLyNqqLZ+6hnrW4x9hpovSXhunLRc2hoZajtMsNcl7pukJJR78OFyPSUdqQ2eUT/le+mNxcrUKLA+QnxOZ+MfLSyUJf5WaRwPWcyUuvQxL3RpEzPZ+WL45AiNvJkAYM7/1oaifQ+IiAjyLeGJqH0Yej9rKZsb7gi5Q==
 {
  "web": {
-  "v": 101,
+  "v": 102,
   "min": 16,
-  "file": "telas-101.zip",
-  "sha": "610075682cc322563316d0d2626e20ae2f8e2c0822a859d5cfdec8b998ae4abb",
-  "notes": "Perguntas do quiz de jogo corrigidas, avisos com botão inteiro na tela e textos de ajuda novos"
+  "file": "telas-102.zip",
+  "sha": "176d58bd6778feb2b326ca818003c758a2b390b181c0528fdb72c5cc987b99e7",
+  "notes": "Atualização mais confiável: confere a versão do momento e tenta de novo sozinha"
  },
  "apk": {
-  "code": 53,
-  "name": "17.0",
-  "file": "sintonia-53.apk",
-  "sha": "3c2084a926495e7918711ab109b6efe5f1908669a4c47e4dae460da461202642",
-  "notes": "Pipo que anda pela sala com joystick, seu próprio Pipo, quatro salas novas, vizinhos que lembram, telão que volta ao mesmo lugar, várias telas na parede, resumo do que você perdeu, perguntas sobre o filme, busca por cena e voz em português"
+  "code": 54,
+  "name": "17.1",
+  "file": "sintonia-54.apk",
+  "sha": "2d1b677efcfabf24bdda62cbb2a6d2894003f15d08995a36da3246f644741fed",
+  "notes": "Atualização que continua de onde parou, tenta de novo sozinha e explica o que fazer quando não dá certo. Inclui o Pipo com joystick, salas novas e as novidades da 17.0"
  }
 }
