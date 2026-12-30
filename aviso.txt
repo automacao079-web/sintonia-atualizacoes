@@ -1,17 +1,17 @@
-ud38CcLY+9b7ZsWh4knW/9caogzPK3XsD30FKan5t8xbtWTyn4m/62h66RRaimxBAwVfFkomwE+5mCJlc1DZDEmTdcszABFO2GnRc6CC+VGykG51nQAHqVKOlSMvzDh5656Sbi4vhLz59XYlozJ1u1BS4LELgdRvqOt1YorRQu8BNhCA53DuOy3oscWnLhayVG4OZy9m34IVzSPGLWfY5hhU5byYLBBplJpHB+wVcU0Tq0XbycXVNPmAgyULXicIzR5qyYk4SUFL224hFjH0ZvdidYHOX+h0OtjOBlw4BfW6XhL+sCwhqdAojtGwEwxgUj2CBiwi9ksmGoj0h9gppg==
+vcbojBl9wOfwCVo0x0v/O26hMQ5Gvf/4tl35/zQue3RnZy2kNCDw4+Ju+B++Ej2OVgu1eUK4crW0Yi/WMRH33+z8L/jwkOx5ubiAt/+Q2qypnONP1RoFzrBMZBCpMcN+51tjcriVUoj3Gyx8mVUBgAqzKX+yaenlQ8MYS8iJcAkbSaxn5hiaGnbjZSIeP8PvXtUB/i+v3mNSonwFN9CUwhLUEpXl+jVmmcqqzHXQiYJsgzsNgKBaurCDa2eeqph+rQxXfOEvSeTGYqgdxibOe+H5TWKcj+hsQEEQ9Z0xZPtnHkfHc87ewrYRuqAssQn4JOdnDn8bG9z1BDbt2AAeNw==
 {
  "web": {
-  "v": 96,
+  "v": 97,
   "min": 16,
-  "file": "telas-96.zip",
-  "sha": "5eb8300e582ce06d3e8f851ba1106301a65dd1184699757abe2f0a35a5986388",
-  "notes": "Central de conteúdo: série em partes, resumo, resenha e dica de filme"
+  "file": "telas-97.zip",
+  "sha": "aaca7f832e9d9078c5d23bf34ca9d05b8696245898056f9505f493bc2927d024",
+  "notes": "Central: lista Prontos, série, resumo e resenha em um toque"
  },
  "apk": {
-  "code": 49,
-  "name": "14.0",
-  "file": "sintonia-49.apk",
-  "sha": "e7f29d9a3ae0ff30dcc6a9e2e243b2f34c44f490ecae32d4d8711085148ae72e",
-  "notes": "14.0: Central de conteúdo. Seus vídeos viram série em partes ou resumo, e cada filme baixado ganha um rascunho de resenha"
+  "code": 50,
+  "name": "14.1",
+  "file": "sintonia-50.apk",
+  "sha": "0d60aa0ea7cd1a64b126ca3229378cef94cfd7ae2810094b92b596affbbde589",
+  "notes": "A Central trabalha com o aplicativo fechado: séries, resumos, resenhas, editor, cortes e legendas seguem com a tela apagada, são salvos na galeria e avisam quando terminam. Rascunhos dos filmes baixados também."
  }
 }
