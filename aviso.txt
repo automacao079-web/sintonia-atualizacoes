@@ -1,17 +1,17 @@
-rKLZV5LjdgELLrsJdcNSn8qmycsLAxDGxku0RDl9eWSHZ7FV40EkG1HZsLauXyyhna4qay2uT7w/rAS0U+Yvgt490UY+YuedwJnFkpMwQGo5O9FHeWG3UQlfqNpskeD17YCG4XDE4VAlTAliMy85KEvzpyzCSn3IcGZjMCJ9Gj+eA/yIWIybgLZletPd9xHT7uR69i4yUJDuDhM7xOw53SXuITeFeeLOdpYNjwzgPozXMVkofpEFiF4NAGZXI9S6+VqDrohPU6BbTvhDP2bbc3sbMZtxD1f2bNqd/eUore3pvPnXtQtzTurQwczCVmm+md9SELbWZajJhtobjBTP3g==
+mNohs+eT0rEFlF+URoss9J48Wwj4spsz8ims2BjtmHz8sI8ZsdEOspuZQUx6G75IMo6htAJuo2biTQ/jEhEDjQ0xsDEYHqYB5saTRrUlqQoMbHZZfjmyJVKTK9NEQr2659TWD6N6A5m0rNlUQkXObaGkqxUsocQs0XA2ZX9If/VakW4a7gBK2cebrQvP1Z3/92uWI6QFNx49pZrSiyh7qF07ybH1hsDrVEmyKyyUMP4VRyKfOUhEbIVprzJEweI7MfuMpflFTI4fIRbPT7dS9KPYJuYawNXbANPIIx19KawIL5X+ynxBBckHKTHv9J7TLt+7u3gBy3XfcOE+yrtnWQ==
 {
  "web": {
-  "v": 100,
+  "v": 101,
   "min": 16,
-  "file": "telas-100.zip",
-  "sha": "6b91d293c7545c03bf7e9adb041aeccec1d6b8f2dac327e7f9a280615190199f",
-  "notes": "Telão na parede com controle desenhado nele, arrastar para mover e redimensionar, botão Fixar, e cinema cheio de Pipos que reagem ao filme"
+  "file": "telas-101.zip",
+  "sha": "610075682cc322563316d0d2626e20ae2f8e2c0822a859d5cfdec8b998ae4abb",
+  "notes": "Perguntas do quiz de jogo corrigidas, avisos com botão inteiro na tela e textos de ajuda novos"
  },
  "apk": {
-  "code": 52,
-  "name": "16.0",
-  "file": "sintonia-52.apk",
-  "sha": "debe91cdcedad9920a7ed56d5c28b4ddb5a0c840899b8e2d8e0876140802e5b8",
-  "notes": "Controle de mídia no próprio telão (toque, mira ou mão), arrastar e fixar a tela na parede, giro com o celular deitado e plateia de Pipos no cinema"
+  "code": 53,
+  "name": "17.0",
+  "file": "sintonia-53.apk",
+  "sha": "3c2084a926495e7918711ab109b6efe5f1908669a4c47e4dae460da461202642",
+  "notes": "Pipo que anda pela sala com joystick, seu próprio Pipo, quatro salas novas, vizinhos que lembram, telão que volta ao mesmo lugar, várias telas na parede, resumo do que você perdeu, perguntas sobre o filme, busca por cena e voz em português"
  }
 }
