@@ -1,17 +1,17 @@
-vcbojBl9wOfwCVo0x0v/O26hMQ5Gvf/4tl35/zQue3RnZy2kNCDw4+Ju+B++Ej2OVgu1eUK4crW0Yi/WMRH33+z8L/jwkOx5ubiAt/+Q2qypnONP1RoFzrBMZBCpMcN+51tjcriVUoj3Gyx8mVUBgAqzKX+yaenlQ8MYS8iJcAkbSaxn5hiaGnbjZSIeP8PvXtUB/i+v3mNSonwFN9CUwhLUEpXl+jVmmcqqzHXQiYJsgzsNgKBaurCDa2eeqph+rQxXfOEvSeTGYqgdxibOe+H5TWKcj+hsQEEQ9Z0xZPtnHkfHc87ewrYRuqAssQn4JOdnDn8bG9z1BDbt2AAeNw==
+YDVK62ilr6M+Qf3e3y9XsWEWMqsEovHp9wx3BRVtjI/U/Z99yr9aa+AymJVCY02gVRGmhs7wYq9i9rwJHVcjSIae0CZlosS37IYKTar//9zjRf6AoWRRQsT5A5SoJlXdU4OjKg9BY4SkvsbcnvQmIFWaOrjCIJuWRLpYy/7BeaPtkzTyj5M14GQiHpuNxrDuooHeBlEjCO+RGDAs2Ue80aCzAvH261FvWQ6FQJa4RHHPYNq683dnjaHn9xbwuEj95JDJ81/jHMAeCGWOXJ580CYmCeAiFWXZV6jbt0O+BEEqivPcS4DMDcLHWEHky+UQOcaPAj1H+s3fh2/J2UOCuw==
 {
  "web": {
-  "v": 97,
+  "v": 98,
   "min": 16,
-  "file": "telas-97.zip",
-  "sha": "aaca7f832e9d9078c5d23bf34ca9d05b8696245898056f9505f493bc2927d024",
-  "notes": "Central: lista Prontos, série, resumo e resenha em um toque"
+  "file": "telas-98.zip",
+  "sha": "4285bdc91c61b50ca7bfb7be2e705f8901e82f25511fee067cee6d19f75c7825",
+  "notes": "Nova página Imersão: jogos em sala, histórias do Pipo, céu, janela 3D, parede de telas e mais"
  },
  "apk": {
-  "code": 50,
-  "name": "14.1",
-  "file": "sintonia-50.apk",
-  "sha": "0d60aa0ea7cd1a64b126ca3229378cef94cfd7ae2810094b92b596affbbde589",
-  "notes": "A Central trabalha com o aplicativo fechado: séries, resumos, resenhas, editor, cortes e legendas seguem com a tela apagada, são salvos na galeria e avisam quando terminam. Rascunhos dos filmes baixados também."
+  "code": 51,
+  "name": "15.0",
+  "file": "sintonia-51.apk",
+  "sha": "54ce6cfd43c60e7919b343f09a565e57ed9fe55b40f614bea135edd99f9d4df8",
+  "notes": "Versão 15: cinema virtual em 3D, telão na sua parede, mesa tática, jogos de corpo, orquestra de celulares e vibração no ritmo"
  }
 }
