@@ -1,17 +1,17 @@
-jFyILwHQuKdrQF55/MQdg1IaxZrUnDJdAk+5pjnUus3HAFw+Xcd4f+AHpwDPKeJQkq37PZ4IMYr6Ptau2deu3Y0s0rf6uok8xV8BzVbCdJ/QSG9rOrVyEJggjKVN++yu/FIRdvnGvuLWrEfOZh75t29FnIv00XbplcVnLWQR0BWPbEo3zWxjYi74XJaifI4y9LClrNQXf4BwF7iYqktc2LGZS8cD/enwQfP7ihNrLgngdgbrk5fOA/JkS0fSUmWaIq4KYMJxcat79IoYMZSkZhxqLfebS/ArM47f2OjRRRFmmDjPCDF7k1iuh3xLA3Wd7TWZyuLy0X6zZTJKLaz3tQ==
+qVa4n1/uS/6SuKmPobq9fJViuIcp0JGnzGTrV3Hk1YgRc90ztPMWAnZEBJRtHewZkH0KlVBn5XzU3LMt2m9g/m2O5b6RGFA75XvSheeFIJnFbzOP3FBZKvGYyIYBEQDpfjHaQBb1n+EL4u+n/nSSFyke3NB6/lbypBLwdKlGD0NTZNWiBFcBxnXxgYitI7DQKZKtgmJnMjdlOucljxusOcpuWBsgQocGmhWNv0TWtpxc/b7Liz4kptOFGQb9hm/7Q/YR0yKxsRepPyPW4MP7Zk3DzKzSl/Xyr32TpFi2SmcYj6aBt66VJOkdBImp+s+86vxxD5wnkSNKqi+wLu8Xwg==
 {
  "web": {
-  "v": 106,
+  "v": 107,
   "min": 16,
-  "file": "telas-106.zip",
-  "sha": "b1e3f5c383b1dbc1d79d34f06f86e62c0caff38cb76385d1c8381261d17b44f2",
-  "notes": "Vinte novidades: linha do tempo, conversa com o Pipo, médico do app, maratona na ordem, automações, memória do Pipo, cápsula do tempo, cofre e tela inicial com blocos de vários tamanhos."
+  "file": "telas-107.zip",
+  "sha": "8fed3ea30d252026d0fcf02f8576d6ee6c69df6b5101121edb3b1ba9fb83be64",
+  "notes": "Dez novidades: nitidez por IA nos baixados, pular abertura e créditos, cor da legenda por personagem, perfil pela voz, vídeo sem tremor, aprender inglês com a legenda, canal da casa, modo viagem, álbum de figurinhas e painel da sua página"
  },
  "apk": {
-  "code": 57,
-  "name": "20.0",
-  "file": "sintonia-57.apk",
-  "sha": "b2e3307a0b64b491fb70b840928e638e22bb13235303becf706d745048e53792",
-  "notes": "Versão 20.0: diálogo limpo, Ei Pipo, ouvido do filme, dublagem com várias vozes, servidor da casa, linha do tempo e aberturas."
+  "code": 58,
+  "name": "21.0",
+  "file": "sintonia-58.apk",
+  "sha": "e6b53f140f3bc51bcc2f26acb642c9edca7dda9a66adbe4416958932acf726d1",
+  "notes": "Dez novidades: nitidez por IA nos baixados, pular abertura e créditos, cor da legenda por personagem, perfil pela voz, vídeo sem tremor, aprender inglês com a legenda, canal da casa, modo viagem, álbum de figurinhas e painel da sua página"
  }
 }
