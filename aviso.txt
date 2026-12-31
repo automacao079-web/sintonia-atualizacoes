@@ -1,17 +1,17 @@
-qVa4n1/uS/6SuKmPobq9fJViuIcp0JGnzGTrV3Hk1YgRc90ztPMWAnZEBJRtHewZkH0KlVBn5XzU3LMt2m9g/m2O5b6RGFA75XvSheeFIJnFbzOP3FBZKvGYyIYBEQDpfjHaQBb1n+EL4u+n/nSSFyke3NB6/lbypBLwdKlGD0NTZNWiBFcBxnXxgYitI7DQKZKtgmJnMjdlOucljxusOcpuWBsgQocGmhWNv0TWtpxc/b7Liz4kptOFGQb9hm/7Q/YR0yKxsRepPyPW4MP7Zk3DzKzSl/Xyr32TpFi2SmcYj6aBt66VJOkdBImp+s+86vxxD5wnkSNKqi+wLu8Xwg==
+bNhCLzrlCQe8JuBmpEeN1AOVk8JavGsgF49rxxVGohopRSGBmDXaQ7VvoGBzGsXYFy8F0XoJIvQ4+Q073m16vevBXA151ICY0hYosB+qu1OFyl6g+hkGvsIsSqH3q6xLu29jTD2s9hIS5WYDPp1MWh7/Dw3UyiM9B+gu8q793Q1A7Gpka6PqXTBVooRPEGnmGGOWLuwxFGm4DkedcHj3uG2qe1RV3qoXmGRJXVUvgMKtvm8pAQiiBThwzoWtwMcjQa4ZoFiZNLBaPq7P43ckaykzm8D+j6sS1SCubjBGOOZrKIMNY4JvOoPTVDVC+WPc7AlJQdS8bvF54B1eBrfYow==
 {
  "web": {
-  "v": 107,
+  "v": 108,
   "min": 16,
-  "file": "telas-107.zip",
-  "sha": "8fed3ea30d252026d0fcf02f8576d6ee6c69df6b5101121edb3b1ba9fb83be64",
-  "notes": "Dez novidades: nitidez por IA nos baixados, pular abertura e créditos, cor da legenda por personagem, perfil pela voz, vídeo sem tremor, aprender inglês com a legenda, canal da casa, modo viagem, álbum de figurinhas e painel da sua página"
+  "file": "telas-108.zip",
+  "sha": "3cda82b7a2b5312d4e697df15914dc6f7fd149d58a37323c0e41a75dc4643613",
+  "notes": "Filme antigo em cores, filme em 3D, raio-x do lance, borracha para fotos, quadrinhos, visual animado, foto com movimento, aviso de cena forte e projetista do Cinema virtual"
  },
  "apk": {
-  "code": 58,
-  "name": "21.0",
-  "file": "sintonia-58.apk",
-  "sha": "e6b53f140f3bc51bcc2f26acb642c9edca7dda9a66adbe4416958932acf726d1",
-  "notes": "Dez novidades: nitidez por IA nos baixados, pular abertura e créditos, cor da legenda por personagem, perfil pela voz, vídeo sem tremor, aprender inglês com a legenda, canal da casa, modo viagem, álbum de figurinhas e painel da sua página"
+  "code": 59,
+  "name": "22.0",
+  "file": "sintonia-59.apk",
+  "sha": "f3e14286be54c7b569f3ef44ba0ee3ac502b083796f28f69725098da6196d4f7",
+  "notes": "Filme antigo em cores, filme em 3D, raio-x do lance, borracha para fotos, quadrinhos, visual animado, foto com movimento, aviso de cena forte e projetista do Cinema virtual"
  }
 }
