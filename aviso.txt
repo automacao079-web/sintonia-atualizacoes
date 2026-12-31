@@ -1,17 +1,17 @@
-V7hvIucOR7NgjAeC7eqqUqaKZpdvqvbcYlSHqdvZ3+pABogPOjdSe2eekjZP7zp+x9/4gknAoXd1VIQ1vD3uLdn8F80ejzVRH7SBnVpsACDGW7Z1mIWlX0QGo2UAi+Sj46Uq+B1oRr2klNLjNioA8aHpd9QcRVzUzcj6YoE7JlBARNnHZCFhaYkhLRF2+2zbzLwBirW2Mj/W4nynbpYBFU5njwNMF1anxkYTCLocPuj9zJE7azlSMhQGRIcAB0UVWWQeuhyO0Q8ybWrWmdT+1bhkYmn3mNgfd/32sVJoyAvS7qthFtOd5nFcBif0zpuEzWZkfKzlJZ+kSODehn+Ngg==
+jFyILwHQuKdrQF55/MQdg1IaxZrUnDJdAk+5pjnUus3HAFw+Xcd4f+AHpwDPKeJQkq37PZ4IMYr6Ptau2deu3Y0s0rf6uok8xV8BzVbCdJ/QSG9rOrVyEJggjKVN++yu/FIRdvnGvuLWrEfOZh75t29FnIv00XbplcVnLWQR0BWPbEo3zWxjYi74XJaifI4y9LClrNQXf4BwF7iYqktc2LGZS8cD/enwQfP7ihNrLgngdgbrk5fOA/JkS0fSUmWaIq4KYMJxcat79IoYMZSkZhxqLfebS/ArM47f2OjRRRFmmDjPCDF7k1iuh3xLA3Wd7TWZyuLy0X6zZTJKLaz3tQ==
 {
  "web": {
-  "v": 104,
+  "v": 106,
   "min": 16,
-  "file": "telas-104.zip",
-  "sha": "c7160c2b62b0efca83edcfcf0d34006400f625d20ea539ac26bf724b3d5a6fbe",
-  "notes": "Botão Funções na lateral do vídeo e conserto de detalhes"
+  "file": "telas-106.zip",
+  "sha": "b1e3f5c383b1dbc1d79d34f06f86e62c0caff38cb76385d1c8381261d17b44f2",
+  "notes": "Vinte novidades: linha do tempo, conversa com o Pipo, médico do app, maratona na ordem, automações, memória do Pipo, cápsula do tempo, cofre e tela inicial com blocos de vários tamanhos."
  },
  "apk": {
-  "code": 55,
-  "name": "18.0",
-  "file": "sintonia-55.apk",
-  "sha": "48f3c06d6ff94e72d2f1063cde9ac3e598d8d7fbebdf15b3c8ca7f99d0a9fd97",
-  "notes": "Cada filme baixado vira vídeos prontos para postar, com narração; botão Funções na lateral; escolha a voz ou use a sua"
+  "code": 57,
+  "name": "20.0",
+  "file": "sintonia-57.apk",
+  "sha": "b2e3307a0b64b491fb70b840928e638e22bb13235303becf706d745048e53792",
+  "notes": "Versão 20.0: diálogo limpo, Ei Pipo, ouvido do filme, dublagem com várias vozes, servidor da casa, linha do tempo e aberturas."
  }
 }
