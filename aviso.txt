@@ -1,17 +1,17 @@
-cMVQ6COuvfM/YmDwupNT5Xu9pBu89CD6XFsDhEFu767+27gYG04bRozkzy4t1G5t28+89O4ZQkEYkjYO9ecMomQ/VFq0Wxff6QYk/DtJjh5bVt3cbL/4VQcIJ1jLPr5AGlW1AIRADtdGZ8sjg4a1HqCQaFRRTnywQO6OBsvebVtMEBmMnJfF9aG+OHAg36UuDqep0nb+9NzFWJXN1+KyRrzuuN2rXt2xl4Ia1kMouaQFUoWnYy9sG6Yx10dmTD4Pp5I3i0TpyN2Z3sDG58cE9BWKqG8bNQVtgDhNsDDse1VbzsnbNQwSAHN48+yWK+3S6umj95n4MjK0pb8cqB1Qiw==
+V7hvIucOR7NgjAeC7eqqUqaKZpdvqvbcYlSHqdvZ3+pABogPOjdSe2eekjZP7zp+x9/4gknAoXd1VIQ1vD3uLdn8F80ejzVRH7SBnVpsACDGW7Z1mIWlX0QGo2UAi+Sj46Uq+B1oRr2klNLjNioA8aHpd9QcRVzUzcj6YoE7JlBARNnHZCFhaYkhLRF2+2zbzLwBirW2Mj/W4nynbpYBFU5njwNMF1anxkYTCLocPuj9zJE7azlSMhQGRIcAB0UVWWQeuhyO0Q8ybWrWmdT+1bhkYmn3mNgfd/32sVJoyAvS7qthFtOd5nFcBif0zpuEzWZkfKzlJZ+kSODehn+Ngg==
 {
  "web": {
-  "v": 103,
+  "v": 104,
   "min": 16,
-  "file": "telas-103.zip",
-  "sha": "4714fa6f282bc6586c1d6743cd4348787764502fc048e997d474c8c9656b046f",
-  "notes": "O dono da lista vê a versão do aplicativo de cada pessoa"
+  "file": "telas-104.zip",
+  "sha": "c7160c2b62b0efca83edcfcf0d34006400f625d20ea539ac26bf724b3d5a6fbe",
+  "notes": "Botão Funções na lateral do vídeo e conserto de detalhes"
  },
  "apk": {
-  "code": 54,
-  "name": "17.1",
-  "file": "sintonia-54.apk",
-  "sha": "2d1b677efcfabf24bdda62cbb2a6d2894003f15d08995a36da3246f644741fed",
-  "notes": "Atualização que continua de onde parou, tenta de novo sozinha e explica o que fazer quando não dá certo. Inclui o Pipo com joystick, salas novas e as novidades da 17.0"
+  "code": 55,
+  "name": "18.0",
+  "file": "sintonia-55.apk",
+  "sha": "48f3c06d6ff94e72d2f1063cde9ac3e598d8d7fbebdf15b3c8ca7f99d0a9fd97",
+  "notes": "Cada filme baixado vira vídeos prontos para postar, com narração; botão Funções na lateral; escolha a voz ou use a sua"
  }
 }
