@@ -1,17 +1,17 @@
-bNhCLzrlCQe8JuBmpEeN1AOVk8JavGsgF49rxxVGohopRSGBmDXaQ7VvoGBzGsXYFy8F0XoJIvQ4+Q073m16vevBXA151ICY0hYosB+qu1OFyl6g+hkGvsIsSqH3q6xLu29jTD2s9hIS5WYDPp1MWh7/Dw3UyiM9B+gu8q793Q1A7Gpka6PqXTBVooRPEGnmGGOWLuwxFGm4DkedcHj3uG2qe1RV3qoXmGRJXVUvgMKtvm8pAQiiBThwzoWtwMcjQa4ZoFiZNLBaPq7P43ckaykzm8D+j6sS1SCubjBGOOZrKIMNY4JvOoPTVDVC+WPc7AlJQdS8bvF54B1eBrfYow==
+YxKd5RYbUBN9mI11ZLgNCrBzNuozwEvrEP3YPfSuPxpCBiAuM5ltTfbepjanCRh96itLc1xzvl6Y2Zy5c5NFF9vwu2TNSL2Hn1I4Oc4v6EmtdkvteBClvm+x0zXLCjPe9LK4oWUnghLa9UjA83cNLUeNKt4rfb/A5S8GO/TVi2FRbmF/Vp0bwvD3Xr1p7x4y5qkAAVFfMm5LANpgsGI2y+zGX17+qzcx8HfeTdsdNoUI9tlKplKLGdqW9kWQZTRoOMduN492FylNWa0fEsXPIAec9xgVzEhRrWsvEo/gIEcxne1FSHBF0cwGo9uGxpPmMhG67rHxyRh2abFRoABGtA==
 {
  "web": {
-  "v": 108,
+  "v": 109,
   "min": 16,
-  "file": "telas-108.zip",
-  "sha": "3cda82b7a2b5312d4e697df15914dc6f7fd149d58a37323c0e41a75dc4643613",
-  "notes": "Filme antigo em cores, filme em 3D, raio-x do lance, borracha para fotos, quadrinhos, visual animado, foto com movimento, aviso de cena forte e projetista do Cinema virtual"
+  "file": "telas-109.zip",
+  "sha": "30e8742582ce49585e88f8a5682c5786d42d22d7cd80a044f89c024cf25622ef",
+  "notes": "O que é isso?: circule algo no vídeo e pergunte. Audiodescrição nos filmes baixados. Criar imagem. Compor trilha para os seus vídeos."
  },
  "apk": {
-  "code": 59,
-  "name": "22.0",
-  "file": "sintonia-59.apk",
-  "sha": "f3e14286be54c7b569f3ef44ba0ee3ac502b083796f28f69725098da6196d4f7",
-  "notes": "Filme antigo em cores, filme em 3D, raio-x do lance, borracha para fotos, quadrinhos, visual animado, foto com movimento, aviso de cena forte e projetista do Cinema virtual"
+  "code": 60,
+  "name": "23.0",
+  "file": "sintonia-60.apk",
+  "sha": "c8b7a0981fea7b29c009f6e35d46af0f703dd63a259805ef3f7f26126ff1560d",
+  "notes": "Versão 23.0: O que é isso?, audiodescrição, criar imagem e compor trilha, tudo no aparelho. Os pacotes novos só baixam se você tocar."
  }
 }
