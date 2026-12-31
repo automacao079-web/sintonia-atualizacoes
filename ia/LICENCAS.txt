@@ -506,3 +506,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+olhos0-*.bin: parte visual do modelo Gemma 4 E2B, do Google DeepMind, licença Apache 2.0 (https://www.apache.org/licenses/LICENSE-2.0). Convertida e reduzida para 8 bits, sem a parte de áudio.
+imagem0-*.bin, imagem1-*.bin e imagem2-*.bin: LCM Dreamshaper v7, de Simian Luo e outros, código MIT, pesos derivados do Stable Diffusion 1.5 sob a licença CreativeML OpenRAIL-M (https://huggingface.co/spaces/CompVis/stable-diffusion-license). Reduzidos para 8 bits. A licença proíbe, entre outros usos, enganar, assediar, prejudicar pessoas ou menores e espalhar informação falsa; quem usa o pacote aceita as mesmas regras.
+imagem3-*.bin: TAESD, de Ollin Boer Bohan, licença MIT.
+musica0-*.bin a musica3-*.bin: Magenta RealTime 2 small, do Google DeepMind, pesos sob a licença Creative Commons Atribuição 4.0 (https://creativecommons.org/licenses/by/4.0/). Convertidos para ONNX e reduzidos para 8 e 16 bits. O uso não pode ferir direitos de outras pessoas.
