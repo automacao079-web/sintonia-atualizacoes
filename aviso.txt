@@ -1,17 +1,17 @@
-JLUBksyCGoJUZpwoLIjptJlzrD01NGCCrmy2zPD+G5fTvJ6tQH7/mewMfrU7Jg19gdy6CdlMzlTJNfvLOVfkBr/FfMEkOrfcHDyU8po8uj6rGmx8jSaj/4HEfJlyaEreJ2qyWOqD1brXUzldfP2lVUf2Byqq1NumeCDGkizk44U/5tgEdQhoJVMn9PCKtZJCgZdeI95B4BQSHgz7sHa0l1UBzxMiKUmbNIy3NenuThoxMm9IImEq4Uav5AokwQDfMVvmh9Sui55/+BE0HvLEp4nPPU9/3lkjNCGjETqLLLNAee+22SzOByUcmI0VM5gDM5XMuxnKmDDgvwLoxjexKg==
+M+0IBzueMXuT+VAHyd/9FXP4gq2MmE70FjitMwPVIbV9JwcMxI08QIN+ViL3lfRGqMrt1Us5xoC8BswtHGwvBwbDS8dXHKJwK0Xf8jUkz1w5xcocgEEcfnr1EVzSLUdsn0WK7/nR94bgT3Fd7gL549niGkmjsg2mkDpTUccgSVsHFZr6k/nnVvYhlpYlV5VD8Zokdf4zGMO7UYRI+vV+YCKD3Akc0yrkbvcyj/XjQdJa8vheoVMTBa3W0WpEBW3XO6vriwgC4CYNWlyXh/K+Dq5rbxFbiq/bXWYKFg8uogypZpEl1g+PD8r1/3wdBty53mPPNfV9OJmJzH5Sqll7qg==
 {
  "web": {
-  "v": 111,
+  "v": 112,
   "min": 16,
-  "file": "telas-111.zip",
-  "sha": "e5c64a329b6a4206deb026f0ca2e6e6edeac383031f8e9dda632d5e0484d9539",
-  "notes": "Acesso: quem já foi aprovado não precisa pedir de novo. Cinema no fone."
+  "file": "telas-112.zip",
+  "sha": "cc0e1bfe0df4ca3b35552c7ba930110bcaee6562725f30504480566f48e809fd",
+  "notes": "Conteúdo do dia: cinco vídeos por dia, um de cada gênero, de filmes baixados ou não"
  },
  "apk": {
-  "code": 62,
-  "name": "24.1",
-  "file": "sintonia-62.apk",
-  "sha": "2494aa44bd3084525f2ed514616eaad37ecc4a7095b8917059aebcbdd8bf0a48",
-  "notes": "Quem já foi aprovado não pede acesso de novo, mesmo se reinstalar o app. Cinema no fone: som imersivo para assistir com fones. Atualize por cima, sem desinstalar."
+  "code": 63,
+  "name": "25.0",
+  "file": "sintonia-63.apk",
+  "sha": "d6ec4132133c7054af09affe9f1e4f85439e12741d5fd4772f58b9ddfb07019a",
+  "notes": "Conteúdo do dia: a Central faz sozinha cinco vídeos por dia, com narração, legenda, capa e texto do post"
  }
 }
